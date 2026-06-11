@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>ورود به پروفایل | املاک صدف پردیس</title>
+<link href="style-v18-filter-icons-compact.css?v=20260608-profile-login" rel="stylesheet"/>
+<style>
+body{margin:0;background:#fffdf8;color:#2d251d}.login-wrap{max-width:430px;margin:0 auto;min-height:100dvh;padding:16px 16px 104px;box-sizing:border-box}.login-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}.login-brand{display:flex;align-items:center;gap:10px}.login-brand img{width:46px;height:46px;border-radius:15px;object-fit:contain;background:#fff;border:1px solid rgba(220,199,169,.7);padding:5px}.login-brand strong{display:block;font-size:14.5px;font-weight:950;color:#2d251d}.login-brand small{display:block;font-size:10.6px;color:#91775c;font-weight:750;margin-top:3px}.login-back{width:42px;height:42px;border-radius:15px;border:1px solid rgba(220,201,176,.74);background:#fff;color:#87623b;text-decoration:none;display:grid;place-items:center;font-size:23px}.login-hero{margin:10px 0 12px;padding:16px 14px;border-radius:25px;background:radial-gradient(circle at 13% 12%,rgba(205,151,70,.16),transparent 26%),linear-gradient(180deg,#fffaf1 0%,#fff 100%);border:1px solid rgba(222,199,166,.68);box-shadow:0 10px 26px rgba(68,45,20,.045)}.login-hero h1{margin:0 0 7px;font-size:20px;font-weight:950;color:#29221d}.login-hero p{margin:0;font-size:11.7px;line-height:1.9;color:#806a55;font-weight:750}.step-card{background:#fff;border:1px solid rgba(220,201,176,.72);border-radius:22px;padding:14px;margin-bottom:11px;box-shadow:0 8px 22px rgba(65,42,18,.045)}.step-title{display:flex;align-items:center;gap:8px;margin-bottom:12px}.step-num{width:28px;height:28px;border-radius:11px;background:#fff7ea;border:1px solid rgba(215,175,112,.5);color:#b77b2f;display:grid;place-items:center;font-size:12px;font-weight:950}.step-title strong{font-size:14px;font-weight:950;color:#302820}.field{display:block;margin:0 0 10px}.field span{display:block;margin:0 2px 6px;font-size:11.5px;font-weight:900;color:#665340}.field input{width:100%;height:48px;box-sizing:border-box;border-radius:16px;border:1px solid rgba(220,201,176,.78);background:#fffdf9;color:#2b241e;padding:0 13px;font-size:16px;font-weight:850;outline:none;-webkit-text-size-adjust:100%}.field input:focus{border-color:rgba(197,145,63,.75);box-shadow:0 0 0 3px rgba(197,145,63,.1)}.field.invalid input{border-color:#d45b48;background:#fff9f8}.hint{font-size:10.8px;line-height:1.8;color:#8d7760;font-weight:750;margin:6px 2px 0}.login-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}.login-btn{width:100%;height:48px;border:0;border-radius:17px;background:linear-gradient(180deg,#d7a95f 0%,#b87b31 100%);color:#fff;font-size:12.7px;font-weight:950;box-shadow:0 10px 24px rgba(155,96,33,.18);margin-top:0;white-space:nowrap}.login-btn.secondary{background:#fff;color:#7d6650;border:1px solid rgba(220,201,176,.72);box-shadow:0 7px 20px rgba(68,45,20,.035)}.login-btn:disabled{opacity:.48;cursor:not-allowed;box-shadow:none;filter:grayscale(.18)}.login-btn.secondary.counting{background:#fff7ea;color:#9a6a2f;border-color:rgba(215,175,112,.56)}.otp-helper{display:none;align-items:center;justify-content:space-between;gap:8px;margin:7px 2px 9px;padding:9px 10px;border-radius:14px;background:#fff7ea;border:1px solid rgba(215,175,112,.45);color:#8a5b24;font-size:10.8px;font-weight:850;line-height:1.8}.otp-helper.show{display:flex}.otp-helper b{white-space:nowrap}.phone-ltr{direction:ltr;unicode-bidi:isolate;display:inline-block;font-family:Arial,Helvetica,sans-serif;font-weight:950;letter-spacing:.2px;color:#704812;white-space:nowrap}.info-pill{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 0 10px;padding:10px 12px;border-radius:16px;background:#fff7ea;border:1px solid rgba(215,175,112,.45);color:#8a5b24;font-size:11.3px;font-weight:850;line-height:1.8}.returning-note{display:none;margin:0 0 12px;padding:11px 12px;border-radius:17px;background:linear-gradient(180deg,#fffaf1,#fff);border:1px solid rgba(215,175,112,.42);color:#7b6044;font-size:11.4px;font-weight:850;line-height:1.85}.returning-note.show{display:block}.returning-note b{color:#3a2d22;font-weight:950}.account-switch{margin:10px 0 0;text-align:center}.account-switch button{border:0;background:transparent;color:#9a6a2f;font-size:11.7px;font-weight:950;text-decoration:underline;text-underline-offset:4px;padding:8px 6px;cursor:pointer}.account-switch button:active{opacity:.72}.soft-warning{display:none;margin-top:9px;padding:9px 11px;border-radius:14px;background:#fff8ec;border:1px dashed rgba(190,132,49,.34);color:#8b6333;font-size:11.2px;font-weight:850;line-height:1.8}.soft-warning.show{display:block}.login-btn.locked{opacity:.52;filter:grayscale(.15);box-shadow:none}.error{display:none;margin-top:9px;padding:10px 12px;border-radius:15px;background:#fff1ee;border:1px solid rgba(212,91,72,.22);color:#b34b38;font-size:11.5px;font-weight:850;line-height:1.8}.error.show{display:block}.bottom-nav .nav-item{text-decoration:none!important}@media(max-width:360px){.login-actions{gap:8px}.login-btn{font-size:11.7px;padding:0 6px}}
+
+/* safari-no-zoom-login-fix */
+@media(max-width:768px){.field input,#mobile,#otpCode,#fullName{font-size:16px!important;}}
+</style>
+
+<style id="sadaf-fav-heart-fill-fix">
+/* علاقه‌مندی فعال: خود قلب روشن می‌شود؛ نقطه/نشان کناری حذف است */
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites::after,
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites:after{
+  content:none!important;
+  display:none!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites{
+  color:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites .icon{
+  color:#c89342!important;
+  stroke:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites .icon path{
+  fill:#c89342!important;
+  stroke:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites small{
+  color:#c89342!important;
+  font-weight:950!important;
+}
+
+/* Fix iPhone/Safari auto-zoom on ad forms and filters */
+@media (max-width: 768px){
+  input, select, textarea,
+  .field input, .field select, .field textarea,
+  .property-specs .field input, .property-specs .field select, .property-specs .field textarea,
+  .advisor-form-section .field input, .advisor-form-section .field select, .advisor-form-section .field textarea,
+  .filter-box input, .filter-box select, .search-box input,
+  .filter-panel input, .filter-panel select, .ads-filter input, .ads-filter select{
+    font-size:16px !important;
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
+  }
+}
+</style>
+</head>
+<body>
+<main class="login-wrap">
+<header class="login-head">
+<div class="login-brand"><img alt="لوگو" src="logo.png"/><div><strong>املاک صدف پردیس</strong><small>ورود امن به پروفایل</small></div></div>
+<a class="login-back" href="index.html">‹</a>
+</header>
+<section class="login-hero">
+<h1>ورود به پروفایل</h1>
+<p>برای مشاهده پروفایل، ابتدا نام و شماره موبایل خود را وارد کنید. سپس با کد پیامک‌شده وارد حساب می‌شوید.</p>
+</section>
+<div class="info-pill" id="loginReason" style="display:none">برای ثبت اطلاعات ملک، لطفاً ابتدا وارد پروفایل خود شوید.</div>
+<section class="step-card" id="loginBox">
+<div class="step-title"><strong>ورود با شماره موبایل</strong></div>
+<div class="returning-note" id="returningNote"></div>
+<label class="field"><span>نام و نام خانوادگی</span><input autocomplete="name" id="fullName" placeholder="لطفا نام و نام خانوادگی خود را به *فارسی* تایپ کنید"/></label>
+<label class="field"><span>شماره موبایل</span><input autocomplete="tel" dir="ltr" id="mobile" inputmode="numeric" maxlength="11" placeholder="09120000000"/></label>
+<label class="field"><span>کد ورود</span><input dir="ltr" id="otpCode" inputmode="numeric" maxlength="4" placeholder="کد پیامک‌شده را وارد کنید"/></label>
+<div class="otp-helper" id="otpHelper"><span id="sentTo">کد ورود ارسال شد.</span><b>کد تست: ۱۲۳۴</b></div>
+<p class="hint">ابتدا شماره موبایل و نام خود را وارد کنید، سپس کد پیامکی را بگیرید و با همان کد وارد پروفایل شوید.</p>
+<div class="login-actions">
+<button class="login-btn secondary" disabled="" id="sendCode" type="button">دریافت کد پیامکی</button>
+<button aria-disabled="true" class="login-btn locked" id="verifyCode" type="button">ورود به پروفایل</button>
+</div>
+<div class="account-switch"><button id="existingAccountBtn" type="button">قبلاً حساب کاربری ایجاد کرده‌ام</button></div>
+<div class="soft-warning" id="loginGuardHint">برای ورود، نام و نام خانوادگی، شماره موبایل ۱۱ رقمی و کد پیامکی را کامل کنید.</div>
+<div class="error" id="loginError"></div>
+</section>
+</main>
+<nav class="bottom-nav">
+<a class="nav-item active" href="profile.html"><svg class="icon" viewbox="0 0 24 24"><circle cx="12" cy="8" r="3.8"></circle><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"></path></svg><small>پروفایل</small></a>
+<a class="nav-item" href="favorites.html"><svg class="icon" viewbox="0 0 24 24"><path d="M12 20.8s-7.8-4.7-7.8-10.7A4.9 4.9 0 0 1 12 6a4.9 4.9 0 0 1 7.8 4.1c0 6-7.8 10.7-7.8 10.7z"></path></svg><small>علاقه‌مندی‌ها</small></a>
+<a class="nav-item" href="ads.html"><svg class="icon" viewbox="0 0 24 24"><rect height="12" rx="1.2" width="14" x="5" y="8"></rect><path d="M8 8V5.2h8V8"></path><path d="M9.2 14h5.6"></path></svg><small>آگهی‌ها</small></a>
+<a class="nav-item" href="messages.html"><svg class="icon" viewbox="0 0 24 24"><path d="M5 6.5h14v9H9l-4 3v-12z"></path><path d="M8.2 10h7.6"></path><path d="M8.2 13h5"></path></svg><small>پیام‌ها</small></a>
+<a class="nav-item" href="index.html"><svg class="icon" viewbox="0 0 24 24"><path d="M3.5 11.5 12 4.5l8.5 7v8.2a.8.8 0 0 1-.8.8h-5.1v-6H9.4v6H4.3a.8.8 0 0 1-.8-.8z"></path><path d="M9.4 20.5v-6h5.2v6"></path></svg><small>خانه</small></a>
+</nav>
+<script>
+(function(){
+  var TEST_CODE='1234';
+  var COOLDOWN_MS=120000;
+  var returningUser=false;
+  var existingMode=false;
+  var savedProfile={};
+  var fullName=document.getElementById('fullName'), mobile=document.getElementById('mobile'), otp=document.getElementById('otpCode');
+  var loginError=document.getElementById('loginError'), otpHelper=document.getElementById('otpHelper');
+  var sendBtn=document.getElementById('sendCode'), verifyBtn=document.getElementById('verifyCode'), guardHint=document.getElementById('loginGuardHint'), existingBtn=document.getElementById('existingAccountBtn');
+  var cooldownTimer=null;
+  function en(v){return String(v||'').replace(/[۰-۹]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d);}).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d);});}
+  function fa(v){return String(v||'').replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d];});}
+  function normalizePhone(value){var raw=en(value).trim();var hasPlus=raw.indexOf('+')===0;var digits=raw.replace(/\D/g,'');if(digits.indexOf('0098')===0)digits='0'+digits.slice(4);else if(digits.indexOf('98')===0 && (hasPlus||digits.length===12||digits.length===13))digits='0'+digits.slice(2);return digits.slice(0,11);} 
+  function cleanMobileInput(){var clean=normalizePhone(mobile.value); if(mobile.value!==clean) mobile.value=clean; return clean;}
+  function sanitizePersianName(value){return String(value||'').replace(/[^آ-یءئؤإأۀةهککی‌ی\s]/g,'').replace(/\s{2,}/g,' ').trimStart();}
+  function isValidPersianName(value){var name=String(value||'').trim();return name.length>=3 && /^[آ-یءئؤإأۀةهککی‌ی\s]+$/.test(name);}
+  function showError(msg){loginError.textContent=msg;loginError.classList.add('show');}
+  function clearError(){loginError.textContent='';loginError.classList.remove('show');document.querySelectorAll('.field').forEach(function(f){f.classList.remove('invalid');});}
+  function showGuard(msg){guardHint.textContent=msg||'برای ورود، همه فیلدهای لازم را کامل کنید.';guardHint.classList.add('show');}
+  function hideGuard(){guardHint.classList.remove('show');}
+  function getNext(){try{return new URLSearchParams(location.search).get('next')||'profile.html';}catch(e){return 'profile.html';}}
+  function showLoginReason(){
+    try{
+      var params=new URLSearchParams(location.search);
+      var reason=params.get('reason')||'';
+      var next=params.get('next')||'';
+      var box=document.getElementById('loginReason');
+      if(box && (reason==='property' || next.indexOf('submit-property')>-1)){
+        box.style.display='flex';
+        box.innerHTML='<span>برای ثبت اطلاعات ملک شما، لازم است ابتدا وارد پروفایل خود شوید. بعد از ورود، ثبت ملک به‌صورت خودکار ادامه پیدا می‌کند.</span>';
+      }
+      if(box && reason==='advisorContact'){
+        box.style.display='flex';
+        box.innerHTML='<span>برای ارتباط با مشاور همین فایل، یک پروفایل کوتاه بسازید. بعد از ورود، به همان صفحه برمی‌گردید و ادامه مسیر را انجام می‌دهید.</span>';
+      }
+    }catch(e){}
+  }
+  function formatTime(ms){var total=Math.max(0,Math.ceil(ms/1000));var m=Math.floor(total/60);var sec=total%60;return fa(String(m).padStart(2,'0')+':'+String(sec).padStart(2,'0'));}
+  function startCooldown(expireAt){
+    if(cooldownTimer) clearInterval(cooldownTimer);
+    function tick(){
+      var remain=Number(expireAt||0)-Date.now();
+      if(remain<=0){
+        clearInterval(cooldownTimer); cooldownTimer=null;
+        localStorage.removeItem('sadafLoginCodeCooldownUntil');
+        sendBtn.classList.remove('counting');
+        sendBtn.textContent='دریافت مجدد کد';
+        sendBtn.disabled=!isBaseReady();
+        return;
+      }
+      sendBtn.disabled=true;
+      sendBtn.classList.add('counting');
+      sendBtn.textContent='ارسال مجدد تا '+formatTime(remain);
+    }
+    tick();
+    cooldownTimer=setInterval(tick,1000);
+  }
+  function getEffectiveName(){
+    if((returningUser || existingMode) && savedProfile && isValidPersianName(savedProfile.fullname) && normalizePhone(savedProfile.mobile)===normalizePhone(mobile.value)) return sanitizePersianName(savedProfile.fullname);
+    if(existingMode) return 'کاربر صدف';
+    return sanitizePersianName(fullName.value);
+  }
+  function isBaseReady(){
+    var nameOk = (returningUser || existingMode) ? true : isValidPersianName(fullName.value);
+    return nameOk && /^09\d{9}$/.test(normalizePhone(mobile.value));
+  }
+  function isLoginReady(){
+    return isBaseReady() && /^\d{4}$/.test(en(otp.value).replace(/\D/g,''));
+  }
+  function updateVerifyButtonState(){
+    if(isLoginReady()){verifyBtn.classList.remove('locked');verifyBtn.setAttribute('aria-disabled','false');hideGuard();}
+    else{verifyBtn.classList.add('locked');verifyBtn.setAttribute('aria-disabled','true');}
+  }
+  function updateSendButtonState(){
+    var activeUntil=Number(localStorage.getItem('sadafLoginCodeCooldownUntil')||0);
+    if(activeUntil>Date.now()){updateVerifyButtonState(); return;}
+    sendBtn.disabled=!isBaseReady();
+    sendBtn.classList.remove('counting');
+    sendBtn.textContent='دریافت کد پیامکی';
+    updateVerifyButtonState();
+  }
+  function validateBase(){
+    clearError();
+    var name=getEffectiveName(); var phone=normalizePhone(mobile.value); var ok=true;
+    if(!existingMode && !returningUser && !isValidPersianName(name)){fullName.closest('.field').classList.add('invalid');ok=false;}
+    if(!/^09\d{9}$/.test(phone)){mobile.closest('.field').classList.add('invalid');ok=false;}
+    if(!ok){showError((returningUser||existingMode) ? 'برای دریافت کد، شماره موبایل حساب باید ۱۱ رقمی و با 09 باشد.' : 'برای دریافت کد، نام و نام خانوادگی فارسی و شماره موبایل ۱۱ رقمی با 09 را وارد کنید.');return null;}
+    return {fullname:name,mobile:phone};
+  }
+  showLoginReason();
+  function setExistingMode(on){
+    existingMode=!!on;
+    clearError(); hideGuard(); otpHelper.classList.remove('show');
+    if(existingMode){
+      fullName.closest('.field').style.display='none';
+      mobile.readOnly=false;
+      if(!returningUser) mobile.value='';
+      var mobileLabel=mobile.closest('.field').querySelector('span');
+      if(mobileLabel) mobileLabel.textContent='شماره موبایل حساب';
+      var hero=document.querySelector('.login-hero p');
+      if(hero) hero.textContent='شماره موبایلی که قبلاً با آن حساب ساخته‌اید وارد کنید و با کد پیامکی وارد پروفایل شوید.';
+      var hint=document.querySelector('.hint');
+      if(hint) hint.textContent='اگر قبلاً حساب ساخته‌اید، فقط شماره موبایل و کد پیامکی کافی است.';
+      if(existingBtn) existingBtn.textContent='ایجاد حساب جدید';
+    }else{
+      fullName.closest('.field').style.display='block';
+      mobile.readOnly=!!returningUser;
+      var mobileLabel2=mobile.closest('.field').querySelector('span');
+      if(mobileLabel2) mobileLabel2.textContent=returningUser?'شماره موبایل حساب شما':'شماره موبایل';
+      var hero2=document.querySelector('.login-hero p');
+      if(hero2) hero2.textContent=returningUser?'حساب شما قبلاً ساخته شده است. برای امنیت بیشتر، فقط شماره موبایل را با کد پیامکی تأیید کنید.':'برای مشاهده پروفایل، ابتدا نام و شماره موبایل خود را وارد کنید. سپس با کد پیامک‌شده وارد حساب می‌شوید.';
+      var hint2=document.querySelector('.hint');
+      if(hint2) hint2.textContent=returningUser?'کد پیامکی را دریافت کنید و بعد از وارد کردن کد، وارد پروفایل شوید.':'ابتدا شماره موبایل و نام خود را وارد کنید، سپس کد پیامکی را بگیرید و با همان کد وارد پروفایل شوید.';
+      if(existingBtn) existingBtn.textContent='قبلاً حساب کاربری ایجاد کرده‌ام';
+    }
+    updateSendButtonState(); updateVerifyButtonState();
+  }
+  try{
+    savedProfile=JSON.parse(localStorage.getItem('sadafProfileData')||'{}')||{};
+    if(savedProfile.fullname) fullName.value=sanitizePersianName(savedProfile.fullname);
+    if(savedProfile.mobile) mobile.value=normalizePhone(savedProfile.mobile);
+    returningUser = !!(isValidPersianName(savedProfile.fullname) && /^09\d{9}$/.test(normalizePhone(savedProfile.mobile)));
+    if(returningUser){
+      fullName.closest('.field').style.display='none';
+      mobile.readOnly=true;
+      var mobileLabel=mobile.closest('.field').querySelector('span');
+      if(mobileLabel) mobileLabel.textContent='شماره موبایل حساب شما';
+      var note=document.getElementById('returningNote');
+      if(note){
+        note.innerHTML='خوش برگشتید <b>'+sanitizePersianName(savedProfile.fullname)+'</b>. برای ورود دوباره، فقط کد پیامکی را دریافت و وارد کنید.';
+        note.classList.add('show');
+      }
+      var hero=document.querySelector('.login-hero p');
+      if(hero) hero.textContent='حساب شما قبلاً ساخته شده است. برای امنیت بیشتر، فقط شماره موبایل را با کد پیامکی تأیید کنید.';
+      var hint=document.querySelector('.hint');
+      if(hint) hint.textContent='کد پیامکی را دریافت کنید و بعد از وارد کردن کد، وارد پروفایل شوید.';
+      existingMode=true;
+      if(existingBtn) existingBtn.textContent='ایجاد حساب جدید';
+    }
+  }catch(e){}
+  if(existingBtn){existingBtn.addEventListener('click',function(){
+    if(returningUser && existingMode){
+      returningUser=false;
+      existingMode=false;
+      savedProfile={};
+      fullName.value='';
+      mobile.value='';
+      otp.value='';
+      localStorage.removeItem('sadafCustomerLoggedIn');
+      var note=document.getElementById('returningNote');
+      if(note){note.classList.remove('show');note.innerHTML='';}
+      setExistingMode(false);
+      updateSendButtonState();
+      updateVerifyButtonState();
+      return;
+    }
+    setExistingMode(!existingMode);
+  });}
+  fullName.addEventListener('input', function(){var clean=sanitizePersianName(fullName.value);if(fullName.value!==clean) fullName.value=clean;updateSendButtonState();});
+  mobile.addEventListener('input', function(){cleanMobileInput(); updateSendButtonState();});
+  otp.addEventListener('input', function(){var clean=en(otp.value).replace(/\D/g,'').slice(0,4); if(otp.value!==clean) otp.value=clean; updateVerifyButtonState();});
+  updateSendButtonState();
+  updateVerifyButtonState();
+  // پیام ارسال کد فقط بعد از کلیک روی دکمه «دریافت کد پیامکی» نمایش داده می‌شود.
+  // اگر کاربر صفحه را رفرش کند، تایمر ادامه دارد اما هشدار ارسال کد دوباره خودکار نمایش داده نمی‌شود.
+  var savedCooldown=Number(localStorage.getItem('sadafLoginCodeCooldownUntil')||0);
+  if(savedCooldown>Date.now()) startCooldown(savedCooldown);
+  sendBtn.addEventListener('click',function(){
+    if(sendBtn.disabled && !sendBtn.classList.contains('counting')) return;
+    var activeUntil=Number(localStorage.getItem('sadafLoginCodeCooldownUntil')||0);
+    if(activeUntil>Date.now()){startCooldown(activeUntil);return;}
+    var data=validateBase(); if(!data) return;
+    data.code=TEST_CODE; data.createdAt=Date.now();
+    localStorage.setItem('sadafPendingLogin',JSON.stringify(data));
+    var expireAt=Date.now()+COOLDOWN_MS;
+    localStorage.setItem('sadafLoginCodeCooldownUntil',String(expireAt));
+    var shownPhone=data.mobile.slice(0,4)+' '+data.mobile.slice(4,7)+' '+data.mobile.slice(7);
+    document.getElementById('sentTo').innerHTML='کد ورود به شماره <bdi class="phone-ltr">'+shownPhone+'</bdi> ارسال شد.';
+    otpHelper.classList.add('show');
+    hideGuard();
+    startCooldown(expireAt);
+    /* جلوگیری از زوم خودکار سافاری: فوکوس اجباری روی فیلد کد حذف شد */
+  });
+  verifyBtn.addEventListener('click',function(){
+    clearError();
+    var effectiveName=getEffectiveName();
+    var nameOk=(existingMode || returningUser) ? true : isValidPersianName(effectiveName);
+    var phone=normalizePhone(mobile.value);
+    var phoneOk=/^09\d{9}$/.test(phone);
+    var code=en(otp.value).replace(/\D/g,'');
+    if(!nameOk || !phoneOk || !/^\d{4}$/.test(code)){
+      if(!nameOk && !returningUser && !existingMode) fullName.closest('.field').classList.add('invalid');
+      if(!phoneOk) mobile.closest('.field').classList.add('invalid');
+      if(!/^\d{4}$/.test(code)) otp.closest('.field').classList.add('invalid');
+      showGuard((returningUser||existingMode) ? 'برای ورود، شماره موبایل و کد پیامکی ۴ رقمی را کامل کنید.' : 'برای ورود، نام فارسی، شماره موبایل ۱۱ رقمی و کد پیامکی ۴ رقمی را کامل کنید.');
+      updateVerifyButtonState();
+      return;
+    }
+    var base=validateBase(); if(!base) return;
+    var pending={}; try{pending=JSON.parse(localStorage.getItem('sadafPendingLogin')||'{}')||{};}catch(err){}
+    if(!pending.code || pending.mobile!==base.mobile){showGuard('ابتدا روی دریافت کد پیامکی بزنید تا کد برای همین شماره ثبت شود.');return;}
+    if(code!==TEST_CODE){otp.closest('.field').classList.add('invalid');showError('کد ورود درست نیست. برای نسخه تست از کد ۱۲۳۴ استفاده کنید.');return;}
+    function isKnownAdvisorPhone(phone){
+      try{
+        var current=localStorage.getItem('sadafAdvisorPhone')||'';
+        var list=JSON.parse(localStorage.getItem('sadafAdvisorPhones')||'[]')||[];
+        return phone && (phone===current || list.indexOf(phone)>-1);
+      }catch(e){return phone && phone===localStorage.getItem('sadafAdvisorPhone');}
+    }
+    if(isKnownAdvisorPhone(phone)){
+      var advisorProfile={}; try{advisorProfile=JSON.parse(localStorage.getItem('sadafProfileData')||'{}')||{};}catch(err){advisorProfile={};}
+      advisorProfile.fullname=sanitizePersianName(effectiveName||advisorProfile.fullname||'مشاور صدف');
+      advisorProfile.mobile=phone;
+      advisorProfile.phone=phone;
+      advisorProfile.role='advisor';
+      advisorProfile.roleAuto=false;
+      advisorProfile.roleSource='advisor-lock';
+      advisorProfile.advisorLoggedIn=true;
+      advisorProfile.advisorPhone=phone;
+      localStorage.setItem('sadafProfileData',JSON.stringify(advisorProfile));
+      var userProfile={}; try{userProfile=JSON.parse(localStorage.getItem('sadafUserProfile')||'{}')||{};}catch(err){userProfile={};}
+      userProfile.fullname=advisorProfile.fullname;
+      userProfile.phone=phone;
+      userProfile.role='advisor';
+      localStorage.setItem('sadafUserProfile',JSON.stringify(userProfile));
+      localStorage.setItem('sadafAdvisorLoggedIn','1');
+      localStorage.setItem('sadafAdvisorPhone',phone);
+      localStorage.setItem('sadafUserRole','advisor');
+      localStorage.removeItem('sadafPendingLogin');
+      window.location.href='profile.html?role=advisor';
+      return;
+    }
+    var profile={}; try{profile=JSON.parse(localStorage.getItem('sadafProfileData')||'{}')||{};}catch(err){}
+    var nextTarget=getNext();
+    var loginForProperty=false, loginForAdvisorContact=false, contactRole='buyer';
+    try{
+      var params=new URLSearchParams(location.search);
+      loginForProperty = params.get('reason')==='property' || nextTarget.indexOf('submit-property')>-1;
+      loginForAdvisorContact = params.get('reason')==='advisorContact';
+      contactRole = params.get('role')==='tenant' ? 'tenant' : 'buyer';
+      try{var pend=JSON.parse(localStorage.getItem('sadafPendingAdvisorContact')||'{}')||{}; if(pend.role==='tenant') contactRole='tenant'; if(pend.role==='buyer') contactRole='buyer';}catch(e){}
+    }catch(err){}
+    profile.fullname=sanitizePersianName(base.fullname);
+    profile.mobile=base.mobile;
+    // ورود ساده فقط حساب را فعال می‌کند؛ نقش کاربر نباید از داده‌های قدیمی یا رفتارهای قبلی حدس زده شود.
+    // نقش فقط وقتی معتبر است که منبع مشخص داشته باشد: انتخاب دستی یا ثبت واقعی ملک.
+    if(loginForAdvisorContact){
+      profile.role=contactRole==='tenant' ? 'tenant' : 'buyer';
+      profile.roleAuto=false;
+      profile.roleSource='contact';
+    }
+    if(!loginForProperty && !loginForAdvisorContact && profile.roleSource !== 'manual' && profile.roleSource !== 'property' && profile.roleSource !== 'contact'){
+      delete profile.role;
+      profile.roleAuto = true;
+      delete profile.roleManual;
+      delete profile.roleSource;
+      try{ localStorage.removeItem('sadafUserBehavior'); }catch(e){}
+    }
+    if(!profile.role){ profile.roleAuto=true; }
+    localStorage.setItem('sadafProfileData',JSON.stringify(profile));
+    var userProfile={}; try{userProfile=JSON.parse(localStorage.getItem('sadafUserProfile')||'{}')||{};}catch(err){}
+    userProfile.fullname=profile.fullname;
+    userProfile.phone=profile.mobile;
+    if(loginForAdvisorContact){ userProfile.role=profile.role; }
+    else if(!userProfile.role || userProfile.role==='customer') userProfile.role='';
+    localStorage.setItem('sadafUserProfile',JSON.stringify(userProfile));
+    localStorage.setItem('sadafCustomerLoggedIn','1');
+    if(localStorage.getItem('sadafUserRole')!=='advisor') localStorage.setItem('sadafUserRole', (loginForProperty || loginForAdvisorContact) ? 'customer' : 'guest');
+    if(loginForProperty){ localStorage.setItem('sadafPendingOwnerFlow','1'); }
+    localStorage.removeItem('sadafPendingLogin');
+    window.location.href=nextTarget;
+  });
+})();
+</script>
+
+<script id="sadaf-bottom-favorites-state-js">
+(function(){
+  var KEY='sadafFavoriteListings';
+  function readFavs(){
+    try{var d=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(d)?d:[];}catch(e){return [];}
+  }
+  function updateFavNav(){
+    var has=readFavs().length>0;
+    document.querySelectorAll('.bottom-nav .nav-item[href*="favorites.html"]').forEach(function(item){
+      item.classList.toggle('has-favorites',has);
+      if(has){item.setAttribute('aria-label','علاقه‌مندی‌ها؛ فایل ذخیره‌شده دارید');}
+      else{item.removeAttribute('aria-label');}
+    });
+  }
+  function delayed(){setTimeout(updateFavNav,80);setTimeout(updateFavNav,260);}
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',updateFavNav); else updateFavNav();
+  window.addEventListener('storage',function(e){if(e.key===KEY) updateFavNav();});
+  document.addEventListener('click',function(e){
+    if(e.target.closest('.featured-fav-btn,.detail-fav-btn,.fav-remove,#clearFavs')) delayed();
+  },true);
+})();
+</script>
+
+
+<script>
+(function(){
+  document.addEventListener('DOMContentLoaded',function(){
+    try{
+      var msg=sessionStorage.getItem('sadafPrivateRedirectReason');
+      if(!msg) return;
+      sessionStorage.removeItem('sadafPrivateRedirectReason');
+      var box=document.createElement('div');
+      box.style.cssText='margin:10px 14px 0;padding:10px 12px;border-radius:16px;background:#fff7ea;border:1px solid rgba(214,178,121,.55);color:#7a5b2d;font-size:12px;font-weight:900;line-height:1.8;text-align:right;direction:rtl';
+      box.textContent=msg;
+      document.body.insertBefore(box, document.body.firstChild);
+    }catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
