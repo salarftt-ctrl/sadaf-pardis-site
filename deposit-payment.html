@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>پرداخت بیعانه | املاک صدف پردیس</title>
+  <link rel="stylesheet" href="style-v18-filter-icons-compact.css" />
+  <style>
+    .deposit-wrap{max-width:520px;margin:0 auto;padding:16px 14px 92px}.deposit-hero{background:linear-gradient(135deg,#1f1a13,#6f5424);color:#fff;border-radius:26px;padding:18px;box-shadow:0 16px 34px rgba(0,0,0,.16)}.deposit-hero small{color:rgba(255,255,255,.78)}.deposit-card{background:#fff;border:1px solid rgba(150,119,55,.18);border-radius:24px;padding:16px;margin-top:14px;box-shadow:0 10px 28px rgba(32,25,15,.07)}.deposit-row{display:grid;gap:8px;margin:12px 0}.deposit-row label{font-size:13px;font-weight:800;color:#433622}.deposit-row input,.deposit-row select,.deposit-row textarea{width:100%;border:1px solid rgba(150,119,55,.24);border-radius:16px;padding:12px;background:#fffaf1;font-family:inherit;font-size:14px;box-sizing:border-box}.deposit-row textarea{min-height:76px;resize:vertical}.deposit-actions{display:flex;gap:10px;margin-top:14px}.btn-gold{flex:1;border:none;border-radius:16px;padding:13px 14px;font-family:inherit;font-weight:900;background:#b88a35;color:#fff}.btn-soft{flex:1;border:1px solid rgba(150,119,55,.25);border-radius:16px;padding:13px 14px;font-family:inherit;font-weight:900;background:#fff7e8;color:#5b421b;text-decoration:none;text-align:center}.deposit-note{font-size:12px;line-height:2;color:#725f42;background:#fff8e9;border:1px dashed rgba(150,119,55,.35);border-radius:18px;padding:12px;margin-top:12px}.receipt-list{display:grid;gap:10px;margin-top:12px}.receipt-item{border:1px solid rgba(150,119,55,.16);border-radius:18px;padding:12px;background:#fffdf8}.receipt-item strong{display:block;margin-bottom:4px}.receipt-item small{color:#7a6b54}.status-pill{display:inline-flex;align-items:center;border-radius:999px;background:#eef8ee;color:#2f7d3f;font-size:12px;font-weight:900;padding:5px 10px;margin-top:8px}.empty-state{color:#8a7a62;text-align:center;padding:16px;font-size:13px}.top-back{display:flex;align-items:center;gap:8px;text-decoration:none;color:#3f3120;font-weight:900;margin-bottom:12px}.top-back span{font-size:22px}.file-name{font-size:12px;color:#7a6b54;margin-top:6px}
+  </style>
+
+<style id="sadaf-fav-heart-fill-fix">
+/* علاقه‌مندی فعال: خود قلب روشن می‌شود؛ نقطه/نشان کناری حذف است */
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites::after,
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites:after{
+  content:none!important;
+  display:none!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites{
+  color:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites .icon{
+  color:#c89342!important;
+  stroke:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites .icon path{
+  fill:#c89342!important;
+  stroke:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites small{
+  color:#c89342!important;
+  font-weight:950!important;
+}
+</style>
+<script src="private-guard.js?v=privacy-separate-20260611"></script>
+</head>
+<body>
+  <main class="deposit-wrap">
+    <a class="top-back" href="profile.html"><span>‹</span> بازگشت به پروفایل</a>
+    <section class="deposit-hero">
+      <small>امکانات مشتری</small>
+      <h1>پرداخت بیعانه</h1>
+      <p>رسید بیعانه را ثبت کنید تا پیگیری معامله و سوابق پرداخت منظم بماند.</p>
+    </section>
+
+    <section class="deposit-card">
+      <h2>ثبت رسید بیعانه</h2>
+      <div class="deposit-row">
+        <label for="propertySelect">انتخاب ملک</label>
+        <select id="propertySelect"></select>
+      </div>
+      <div class="deposit-row">
+        <label for="amountInput">مبلغ بیعانه</label>
+        <input id="amountInput" inputmode="numeric" placeholder="مثلاً ۵۰,۰۰۰,۰۰۰ تومان" />
+      </div>
+      <div class="deposit-row">
+        <label for="payerInput">نام پرداخت‌کننده</label>
+        <input id="payerInput" placeholder="نام مشتری یا مالک" />
+      </div>
+      <div class="deposit-row">
+        <label for="receiptInput">آپلود رسید</label>
+        <input id="receiptInput" type="file" accept="image/*,.pdf" />
+        <div id="fileName" class="file-name"></div>
+      </div>
+      <div class="deposit-row">
+        <label for="noteInput">توضیحات</label>
+        <textarea id="noteInput" placeholder="مثلاً بیعانه برای بازدید یا رزرو فایل"></textarea>
+      </div>
+      <div class="deposit-actions">
+        <button class="btn-gold" id="saveDeposit">ثبت رسید</button>
+        <a class="btn-soft" href="tel:+982176240118">تماس با دفتر</a>
+      </div>
+      <div class="deposit-note">پس از ثبت رسید، اطلاعات برای بررسی و پیگیری دفتر آماده می‌شود.</div>
+    </section>
+
+    <section class="deposit-card">
+      <h2>رسیدهای ثبت‌شده</h2>
+      <div id="receiptList" class="receipt-list"></div>
+    </section>
+  </main>
+
+<script>
+(function(){
+  const PROPS_KEY='sadaf_owner_properties';
+  const DEPOSIT_KEY='sadaf_deposit_receipts';
+  const propertySelect=document.getElementById('propertySelect');
+  const amountInput=document.getElementById('amountInput');
+  const payerInput=document.getElementById('payerInput');
+  const receiptInput=document.getElementById('receiptInput');
+  const fileName=document.getElementById('fileName');
+  const noteInput=document.getElementById('noteInput');
+  const saveBtn=document.getElementById('saveDeposit');
+  const receiptList=document.getElementById('receiptList');
+
+  function read(key,fallback){try{return JSON.parse(localStorage.getItem(key)||JSON.stringify(fallback));}catch(e){return fallback;}}
+  function write(key,value){localStorage.setItem(key,JSON.stringify(value));}
+  function faDate(){return new Date().toLocaleDateString('fa-IR');}
+  function money(v){return (v||'').toString().trim();}
+  function loadProperties(){
+    const props=read(PROPS_KEY,[]);
+    propertySelect.innerHTML='';
+    if(!props.length){
+      const op=document.createElement('option');op.value='general';op.textContent='بدون انتخاب ملک مشخص';propertySelect.appendChild(op);return;
+    }
+    props.forEach(p=>{
+      const op=document.createElement('option');op.value=p.id||p.code||p.title;op.textContent=(p.title||'ملک ثبت‌شده')+' - '+(p.phase||'پردیس');propertySelect.appendChild(op);
+    });
+  }
+  function render(){
+    const receipts=read(DEPOSIT_KEY,[]);
+    if(!receipts.length){receiptList.innerHTML='<div class="empty-state">هنوز رسید بیعانه‌ای ثبت نشده است.</div>';return;}
+    receiptList.innerHTML=receipts.map(r=>`<div class="receipt-item"><strong>${r.amount||'مبلغ ثبت نشده'}</strong><small>${r.propertyTitle||'بدون ملک مشخص'} · ${r.payer||'پرداخت‌کننده ثبت نشده'} · ${r.date}</small><br><span class="status-pill">در انتظار بررسی دفتر</span>${r.fileName?`<div class="file-name">فایل رسید: ${r.fileName}</div>`:''}${r.note?`<div class="file-name">${r.note}</div>`:''}</div>`).join('');
+  }
+  receiptInput.addEventListener('change',()=>{fileName.textContent=receiptInput.files[0]?('فایل انتخاب‌شده: '+receiptInput.files[0].name):'';});
+  saveBtn.addEventListener('click',()=>{
+    const props=read(PROPS_KEY,[]);
+    const selected=propertySelect.value;
+    const prop=props.find(p=>(p.id||p.code||p.title)==selected);
+    const receipts=read(DEPOSIT_KEY,[]);
+    receipts.unshift({id:'dep-'+Date.now(),propertyId:selected,propertyTitle:prop?(prop.title||'ملک ثبت‌شده'):'بدون ملک مشخص',amount:money(amountInput.value),payer:payerInput.value.trim(),fileName:receiptInput.files[0]?receiptInput.files[0].name:'',note:noteInput.value.trim(),date:faDate(),status:'pending'});
+    write(DEPOSIT_KEY,receipts);
+    amountInput.value='';payerInput.value='';receiptInput.value='';fileName.textContent='';noteInput.value='';
+    render();
+    alert('رسید بیعانه ثبت شد.');
+  });
+  loadProperties();render();
+})();
+</script>
+</body>
+</html>

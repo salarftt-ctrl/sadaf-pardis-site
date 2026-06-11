@@ -1,0 +1,87 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ورود مشاوران صدف | املاک صدف</title><link rel="stylesheet" href="style-v18-filter-icons-compact.css"><style>
+body{margin:0;background:#fbf8f3;color:#2d251d;font-family:inherit}.page{max-width:430px;margin:0 auto;padding:18px 16px 92px}.top{display:flex;align-items:center;gap:10px;margin-bottom:16px}.back{width:42px;height:42px;border-radius:15px;border:1px solid rgba(214,190,157,.7);background:#fff;color:#8b653a;text-decoration:none;display:grid;place-items:center;font-size:24px}.title h1{font-size:20px;margin:0 0 4px;font-weight:950}.title p{font-size:12px;margin:0;color:#8a7560;font-weight:700}.box{background:#fff;border:1px solid rgba(214,190,157,.68);border-radius:24px;padding:16px;margin-bottom:12px;box-shadow:0 9px 24px rgba(80,52,22,.055)}.box p{font-size:13px;line-height:2;color:#6f5b47;margin:0;font-weight:750}.field-label{display:block;font-size:12px;color:#8a7560;font-weight:850;margin-bottom:8px}.input{width:100%;box-sizing:border-box;border:1px solid rgba(214,190,157,.75);border-radius:16px;padding:13px 14px;font:inherit;font-size:16px;font-weight:800;background:#fffaf4;margin-bottom:12px;direction:ltr;text-align:left}.hint{font-size:11px;color:#9a8266;font-weight:750;line-height:1.8;margin:-4px 2px 12px}.error{display:none;margin:8px 0 0;color:#b13b2e;background:#fff4f1;border:1px solid rgba(177,59,46,.22);border-radius:14px;padding:10px 12px;font-size:11.5px;font-weight:850;line-height:1.8}.error.show{display:block}.submit{width:100%;border:0;border-radius:18px;background:linear-gradient(135deg,#c59a45,#e0bf72);color:#fff;font:inherit;font-weight:950;padding:14px;margin-top:8px;box-shadow:0 10px 24px rgba(175,118,42,.18)}.call{display:flex;justify-content:center;align-items:center;height:48px;border-radius:17px;background:linear-gradient(180deg,#d7a95f,#b87b31);color:#fff;text-decoration:none;font-weight:950;margin-top:12px}.test-note{background:#fff8ee;border:1px dashed rgba(196,148,81,.38);border-radius:16px;padding:10px 12px;color:#7f684f;font-size:11.5px;font-weight:800;line-height:1.8;margin-top:8px}
+
+/* safari-no-zoom-advisor-login-fix */
+@media(max-width:768px){.input{font-size:16px!important;}}
+</style>
+<style id="sadaf-fav-heart-fill-fix">
+/* علاقه‌مندی فعال: خود قلب روشن می‌شود؛ نقطه/نشان کناری حذف است */
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites::after,
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites:after{
+  content:none!important;
+  display:none!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites{
+  color:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites .icon{
+  color:#c89342!important;
+  stroke:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites .icon path{
+  fill:#c89342!important;
+  stroke:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites small{
+  color:#c89342!important;
+  font-weight:950!important;
+}
+
+/* Fix iPhone/Safari auto-zoom on ad forms and filters */
+@media (max-width: 768px){
+  input, select, textarea,
+  .field input, .field select, .field textarea,
+  .property-specs .field input, .property-specs .field select, .property-specs .field textarea,
+  .advisor-form-section .field input, .advisor-form-section .field select, .advisor-form-section .field textarea,
+  .filter-box input, .filter-box select, .search-box input,
+  .filter-panel input, .filter-panel select, .ads-filter input, .ads-filter select{
+    font-size:16px !important;
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
+  }
+}
+</style>
+</head><body><main class="page"><div class="top"><a class="back" href="index.html">‹</a><div class="title"><h1>ورود مشاوران صدف</h1><p>دسترسی مخصوص مشاوران املاک صدف پردیس</p></div></div><section class="box"><p>برای ورود به بخش مشاوران، شماره موبایل و کد ورود را وارد کنید.</p><div class="test-note">کد ورود نمونه برای بررسی نسخه فعلی: ۱۲۳۴</div></section><section class="box"><form id="advisorLoginForm" novalidate><label class="field-label" for="advisorPhone">شماره موبایل مشاور</label><input id="advisorPhone" class="input" inputmode="tel" autocomplete="tel" placeholder="مثلاً 09123456789"><label class="field-label" for="advisorCode">کد ورود</label><input id="advisorCode" class="input" inputmode="numeric" autocomplete="one-time-code" placeholder="مثلاً 1234" maxlength="6"><div class="hint">در نسخه نهایی، کد ورود از طریق پیامک ارسال می‌شود.</div><button class="submit" type="submit">ورود به پنل مشاور</button><div class="error" id="advisorLoginError"></div></form></section><a class="call" href="tel:+982176240118">تماس با املاک صدف</a></main><script>
+(function(){
+  function cleanDigits(v){return String(v||'').replace(/[۰-۹]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d);}).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d);}).replace(/\D/g,'');}
+  function normalizePhone(v){var d=cleanDigits(v); if(d.indexOf('0098')===0)d='0'+d.slice(4); if(d.indexOf('98')===0)d='0'+d.slice(2); return d;}
+  function showError(msg){var el=document.getElementById('advisorLoginError'); if(el){el.textContent=msg; el.classList.add('show');}}
+  function save(key,val){try{localStorage.setItem(key, JSON.stringify(val));}catch(e){}}
+  var form=document.getElementById('advisorLoginForm'); if(!form) return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var phone=normalizePhone(document.getElementById('advisorPhone').value);
+    var code=cleanDigits(document.getElementById('advisorCode').value);
+    if(!/^09\d{9}$/.test(phone)){showError('شماره موبایل مشاور را درست وارد کنید؛ مثلاً 09123456789');return;}
+    if(code.length<4){showError('کد ورود باید حداقل ۴ رقم باشد. برای تست می‌توانید 1234 بزنید.');return;}
+    var advisor={role:'advisor',roleAuto:false,advisorLoggedIn:true,advisorPhone:phone,phone:phone,name:'مشاور صدف',updatedAt:Date.now()};
+    save('sadafUserProfile', advisor);
+    try{
+      localStorage.setItem('sadafUserRole','advisor');
+      localStorage.setItem('sadafAdvisorLoggedIn','1');
+      localStorage.setItem('sadafAdvisorPhone',phone);
+      var advisorPhones=[];
+      try{advisorPhones=JSON.parse(localStorage.getItem('sadafAdvisorPhones')||'[]')||[];}catch(e){advisorPhones=[];}
+      if(advisorPhones.indexOf(phone)===-1) advisorPhones.push(phone);
+      localStorage.setItem('sadafAdvisorPhones',JSON.stringify(advisorPhones));
+    }catch(err){}
+    window.location.href='advisor-profile.html';
+  });
+})();
+</script>
+<script>
+(function(){
+  document.addEventListener('DOMContentLoaded',function(){
+    try{
+      var msg=sessionStorage.getItem('sadafPrivateRedirectReason');
+      if(!msg) return;
+      sessionStorage.removeItem('sadafPrivateRedirectReason');
+      var box=document.createElement('div');
+      box.style.cssText='margin:10px 14px 0;padding:10px 12px;border-radius:16px;background:#fff7ea;border:1px solid rgba(214,178,121,.55);color:#7a5b2d;font-size:12px;font-weight:900;line-height:1.8;text-align:right;direction:rtl';
+      box.textContent=msg;
+      document.body.insertBefore(box, document.body.firstChild);
+    }catch(e){}
+  });
+})();
+</script>
+</body></html>

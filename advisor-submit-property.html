@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<meta name="robots" content="noindex,nofollow"/>
+<title>ثبت آگهی مشاور | املاک صدف پردیس</title>
+<link href="style-v18-filter-icons-compact.css?v=20260606-submit" rel="stylesheet"/>
+<style>
+body{background:#fffdf8}.submit-head{margin:12px 0 12px;padding:16px 14px;border-radius:24px;background:radial-gradient(circle at 10% 12%,rgba(205,151,70,.13),transparent 25%),linear-gradient(180deg,#fffaf1 0%,#fff 100%);border:1px solid rgba(222,199,166,.65);box-shadow:0 10px 26px rgba(68,45,20,.045)}.submit-head h1{margin:0 0 7px;font-size:20px;line-height:1.5;color:#25201c;font-weight:950}.submit-head p{margin:0;color:#8a7461;font-size:11.8px;font-weight:800;line-height:1.9}.step-card{display:flex;align-items:center;gap:8px;margin:0 0 13px;padding:10px;border-radius:18px;background:#fff;border:1px solid rgba(220,201,176,.72);box-shadow:0 8px 22px rgba(65,42,18,.04)}.step-dot{width:28px;height:28px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#fff7ea;border:1px solid rgba(215,175,112,.5);color:#a66e24;font-size:12px;font-weight:950}.step-card small{display:block;color:#7d6650;font-size:10.8px;font-weight:800;line-height:1.7}.form-card{margin:0 0 13px;padding:14px;border-radius:22px;background:#fff;border:1px solid rgba(220,201,176,.72);box-shadow:0 8px 22px rgba(65,42,18,.045)}.form-card h2{margin:0 0 12px;font-size:15.8px;color:#2a241f;font-weight:950}.field{margin:0 0 11px}.field label{display:block;margin:0 0 7px;color:#5f5145;font-size:11.4px;font-weight:950}.field input,.field select,.field textarea{width:100%;box-sizing:border-box;border:1px solid rgba(220,201,176,.9);background:#fffdf9;border-radius:16px;min-height:45px;padding:0 12px;color:#2d261f;font-size:13px;font-weight:850;outline:none;font-family:inherit}.property-specs{padding:15px 13px 16px}.property-specs h2{margin-bottom:14px}.property-specs .grid-2{grid-template-columns:1fr;gap:12px;margin-bottom:12px}.property-specs .grid-2 .field{margin-bottom:0;min-width:0}.property-specs .field{margin-bottom:12px}.property-specs .field label{font-size:12px;margin-bottom:8px}.property-specs .field input,.property-specs .field select{display:block;width:100%;min-height:56px;border-radius:18px;padding:0 14px;font-size:14px;line-height:1.45;text-align:right}.property-specs .field textarea{display:block;width:100%;min-height:108px;border-radius:18px;font-size:13.5px;padding:13px 14px;text-align:right}.property-specs select{appearance:auto;background-color:#fffdf9}
+/* اندازه یکسان برای باکس‌های متراژ، خواب و طبقه */
+.property-specs #area,
+.property-specs #rooms,
+.property-specs #floor{
+  width:100% !important;
+  height:56px !important;
+  min-height:56px !important;
+  max-height:56px !important;
+  box-sizing:border-box !important;
+  border-radius:18px !important;
+  padding:0 14px !important;
+  font-size:14px !important;
+  line-height:56px !important;
+}
+.property-specs #rooms{
+  line-height:normal !important;
+}
+.property-specs #price{font-size:13.4px}.amount-words{display:none;margin-top:7px;color:#9a846e;font-size:11.4px;font-weight:850;line-height:1.8;opacity:.74;background:#fffaf1;border:1px solid rgba(220,201,176,.55);border-radius:13px;padding:7px 10px}.amount-words.show{display:block}.amount-words:before{content:"معادل نوشتاری: ";color:#b1813a;font-weight:950}.property-specs .toman-input{direction:rtl;text-align:right;unicode-bidi:plaintext}.field textarea{min-height:92px;padding:12px;resize:none;line-height:1.8}.field input:focus,.field select:focus,.field textarea:focus{border-color:rgba(190,130,45,.9);box-shadow:0 0 0 3px rgba(205,151,70,.13)}.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:9px}.type-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px}.type-chip{height:44px;border-radius:16px;border:1px solid rgba(220,201,176,.9);background:#fffdf9;color:#786653;font-size:12px;font-weight:950;font-family:inherit}.type-chip.active{background:#c89342;color:#fff;border-color:#c89342;box-shadow:0 8px 18px rgba(200,147,66,.22)}.upload-box{border:1.4px dashed rgba(190,130,45,.62);background:linear-gradient(180deg,#fffaf1 0%,#fffdf9 100%);border-radius:22px;padding:16px 14px;text-align:right;position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;min-height:92px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.72),0 10px 24px rgba(83,55,22,.045)}.upload-box:before{content:'+';width:46px;height:46px;border-radius:17px;background:#fff;border:1px solid rgba(218,191,151,.78);color:#b77b2f;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:700;flex:none;box-shadow:0 8px 18px rgba(120,78,32,.08)}.upload-box input{position:absolute;inset:0;opacity:0;cursor:pointer}.upload-copy{min-width:0;flex:1}.upload-box strong{display:block;color:#5e4a37;font-size:13.4px;font-weight:950;margin-bottom:4px}.upload-box small{display:block;color:#8a7661;font-size:11.2px;font-weight:800;line-height:1.8}.upload-hint-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.upload-hint-row span{font-size:10.3px;font-weight:900;color:#9a6a2c;background:#fff;border:1px solid rgba(221,199,166,.75);border-radius:999px;padding:4px 8px}.preview-row{display:flex;gap:8px;overflow-x:auto;padding-top:11px;scrollbar-width:none}.preview-row::-webkit-scrollbar{display:none}.preview-row img{width:70px;height:70px;border-radius:18px;object-fit:cover;border:1px solid rgba(220,201,176,.92);flex:none;box-shadow:0 7px 16px rgba(65,42,18,.07)}.submit-actions{position:sticky;bottom:82px;z-index:5;display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:14px 0 104px}.btn-primary,.btn-secondary{height:48px;border-radius:17px;border:0;font-family:inherit;font-size:13px;font-weight:950;text-decoration:none!important;display:flex;align-items:center;justify-content:center}.btn-primary{background:#c89342;color:#fff;box-shadow:0 10px 20px rgba(200,147,66,.23)}.btn-secondary{background:#fff;color:#7d6650;border:1px solid rgba(220,201,176,.82)}.toast{position:fixed;left:16px;right:16px;bottom:94px;background:#2b241e;color:#fff;border-radius:18px;padding:12px 14px;font-size:12px;font-weight:900;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.18);z-index:50;display:none}.toast.show{display:block}.error{color:#b85b2d;font-size:10.5px;font-weight:900;margin-top:6px;display:none}.bottom-nav .nav-item{text-decoration:none!important}@media(max-width:380px){.submit-head h1{font-size:18.5px}.grid-2{gap:8px}.field input,.field select,.field textarea{font-size:12.5px}.property-specs .grid-2{grid-template-columns:1fr;gap:12px}.property-specs .field input,.property-specs .field select{min-height:56px;font-size:13.8px;padding:0 14px}.property-specs #price{font-size:13.2px}.submit-actions{bottom:78px}}@media(max-width:340px){.property-specs .grid-2{grid-template-columns:1fr}.property-specs .grid-2 .field{margin-bottom:0}}
+
+
+/* روتوش نهایی فرم مشخصات ملک */
+.property-specs{
+  padding:16px 13px 17px !important;
+  border-radius:26px !important;
+  background:linear-gradient(180deg,#fffaf2 0%,#ffffff 58%,#fffdf9 100%) !important;
+  border:1px solid rgba(210,177,126,.72) !important;
+  box-shadow:0 14px 34px rgba(77,51,25,.07) !important;
+}
+.property-specs h2{
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin:0 0 4px !important;
+  font-size:16px !important;
+  color:#2b241d !important;
+}
+.property-specs h2:before{
+  content:"";
+  width:9px;height:9px;border-radius:50%;
+  background:#c89342;
+  box-shadow:0 0 0 6px rgba(200,147,66,.12);
+  flex:none;
+}
+.spec-subtitle{
+  margin:0 0 13px;
+  color:#927a61;
+  font-size:11.2px;
+  font-weight:800;
+  line-height:1.85;
+}
+.property-specs .grid-2{
+  display:grid !important;
+  grid-template-columns:1fr 1fr !important;
+  gap:9px !important;
+  margin-bottom:9px !important;
+}
+.property-specs .field{
+  position:relative;
+  margin:0 0 10px !important;
+  padding:10px 11px 9px;
+  border-radius:20px;
+  background:rgba(255,255,255,.86);
+  border:1px solid rgba(220,201,176,.82);
+  box-shadow:0 8px 20px rgba(70,44,17,.045);
+}
+.property-specs .grid-2 .field{margin-bottom:0 !important;}
+.property-specs .field label{
+  margin:0 0 5px !important;
+  color:#9a6b31 !important;
+  font-size:10.6px !important;
+  font-weight:950 !important;
+  line-height:1.5;
+}
+.property-specs .field input,
+.property-specs .field select,
+.property-specs .field textarea{
+  min-height:36px !important;
+  height:auto !important;
+  border:0 !important;
+  background:transparent !important;
+  border-radius:0 !important;
+  padding:0 !important;
+  box-shadow:none !important;
+  font-size:13.2px !important;
+  color:#2d261f !important;
+  font-weight:900 !important;
+}
+.property-specs .field select{
+  appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,#b98743 50%),linear-gradient(135deg,#b98743 50%,transparent 50%) !important;
+  background-position:left 8px center,left 3px center !important;
+  background-size:5px 5px,5px 5px !important;
+  background-repeat:no-repeat !important;
+  padding-left:20px !important;
+}
+.property-specs .field textarea{
+  min-height:78px !important;
+  line-height:1.85 !important;
+  padding-top:4px !important;
+}
+.property-specs #area,
+.property-specs #rooms,
+.property-specs #floor{
+  height:36px !important;
+  min-height:36px !important;
+  max-height:36px !important;
+  line-height:36px !important;
+  padding:0 !important;
+  border-radius:0 !important;
+}
+.property-specs .field:focus-within{
+  border-color:rgba(190,130,45,.95);
+  box-shadow:0 0 0 3px rgba(200,147,66,.13),0 10px 22px rgba(70,44,17,.06);
+  background:#fff;
+}
+.property-specs .error{
+  margin-top:7px;
+  padding:6px 8px;
+  border-radius:11px;
+  background:rgba(184,91,45,.08);
+}
+.property-specs .amount-words{
+  margin-top:8px !important;
+  border-radius:14px !important;
+  background:#fff7ea !important;
+}
+@media(max-width:360px){
+  .property-specs .grid-2{grid-template-columns:1fr 1fr !important;gap:8px !important;}
+  .property-specs .field{padding:9px 9px 8px;}
+  .property-specs .field input,.property-specs .field select{font-size:12.6px !important;}
+}
+
+
+/* Divar-style advisor submit form - Sadaf */
+.advisor-submit-head{margin:12px 0 12px;padding:16px 14px;border-radius:24px;background:linear-gradient(180deg,#fff9ef 0%,#fff 100%);border:1px solid rgba(221,199,166,.78);box-shadow:0 12px 30px rgba(63,40,18,.055)}
+.advisor-submit-kicker{display:inline-flex;align-items:center;gap:7px;margin-bottom:8px;padding:6px 10px;border-radius:999px;background:#fff;border:1px solid rgba(215,185,139,.75);color:#9a6a2c;font-size:10.8px;font-weight:950}
+.advisor-submit-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:#c89342;box-shadow:0 0 0 5px rgba(200,147,66,.13)}
+.advisor-submit-head h1{margin:0 0 7px;font-size:20px;line-height:1.5;color:#251f18;font-weight:950;text-align:right}
+.advisor-submit-head p{margin:0;color:#816b55;font-size:11.8px;font-weight:850;line-height:1.9}
+.advisor-submit-status{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 0}.advisor-submit-status span{display:flex;flex-direction:column;gap:3px;padding:10px 7px;border-radius:17px;background:#fff;border:1px solid rgba(222,201,172,.78);box-shadow:0 8px 20px rgba(65,42,18,.04);text-align:center;color:#8a735c;font-size:10.5px;font-weight:900}.advisor-submit-status b{font-size:13px;color:#2c241c;font-weight:950}.advisor-form-section{margin:0 0 12px;padding:13px;border-radius:24px;background:#fff;border:1px solid rgba(220,201,176,.75);box-shadow:0 10px 26px rgba(65,42,18,.045)}.advisor-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}.advisor-section-title h2{margin:0;font-size:15px;color:#2a231d;font-weight:950}.advisor-section-title small{color:#9a8066;font-size:10.6px;font-weight:850;white-space:nowrap}.advisor-step-num{width:28px;height:28px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:#fff7ea;border:1px solid rgba(200,147,66,.35);color:#a66e24;font-size:12px;font-weight:950;margin-left:7px}.advisor-type-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.advisor-field-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.advisor-form-section .field{margin:0 0 10px;padding:10px 11px 9px;border-radius:19px;background:#fffdf9;border:1px solid rgba(220,201,176,.82);box-shadow:none}.advisor-form-section .field label{margin:0 0 6px;color:#99672c;font-size:10.8px;font-weight:950}.advisor-form-section .field input,.advisor-form-section .field select,.advisor-form-section .field textarea{width:100%;min-height:38px;border:0!important;background:transparent!important;padding:0!important;border-radius:0!important;font-size:13.2px!important;font-weight:900;color:#2d261f;box-shadow:none!important;outline:0;font-family:inherit}.advisor-form-section .field textarea{min-height:92px;line-height:1.9;padding-top:4px!important}.advisor-form-section .field:focus-within{background:#fff;border-color:rgba(190,130,45,.92);box-shadow:0 0 0 3px rgba(200,147,66,.13)}.advisor-type-chip{height:46px;border-radius:18px;border:1px solid rgba(220,201,176,.9);background:#fffdf9;color:#76614c;font-size:12px;font-weight:950;font-family:inherit}.advisor-type-chip.active{background:#c89342;color:#fff;border-color:#c89342;box-shadow:0 8px 18px rgba(200,147,66,.22)}.advisor-tip-box{margin-top:10px;padding:11px 12px;border-radius:18px;background:#fff8ed;border:1px solid rgba(222,198,162,.75);color:#866b52;font-size:11px;font-weight:850;line-height:1.9}.advisor-tip-box b{color:#a66e24}.advisor-quality{display:grid;gap:8px;margin-top:4px}.advisor-quality span{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:16px;background:#fffdf9;border:1px solid rgba(222,201,172,.72);color:#826b55;font-size:11px;font-weight:900}.advisor-quality i{width:20px;height:20px;border-radius:9px;background:#fff3df;color:#b47a30;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-weight:950;flex:none}.advisor-upload-note{margin-top:10px;color:#8a735d;font-size:10.8px;font-weight:850;line-height:1.8}.submit-actions{grid-template-columns:1.2fr .8fr!important}.btn-primary{background:linear-gradient(135deg,#c89342,#b77b2f)!important}.btn-primary:after{content:"‹";font-size:20px;margin-right:6px;transform:rotate(180deg)}@media(max-width:380px){.advisor-field-grid{grid-template-columns:1fr 1fr;gap:8px}.advisor-submit-status span{font-size:10px;padding:9px 5px}.advisor-section-title small{display:none}.advisor-form-section{padding:12px}.advisor-submit-head h1{font-size:18.5px}}
+
+
+/* Inline publish validation summary */
+.publish-validation-summary{display:none;margin:4px 0 10px;padding:12px 13px;border-radius:18px;background:#fff4ee;border:1px solid rgba(190,83,38,.28);color:#8f3f21;font-size:12px;font-weight:900;line-height:1.9;text-align:right;box-shadow:0 8px 20px rgba(133,64,28,.06)}
+.publish-validation-summary.show{display:block}
+.publish-validation-summary b{display:block;margin-bottom:4px;color:#7b3218;font-size:12.5px;font-weight:950}
+.publish-validation-summary span{display:block;color:#9a4d29;font-weight:850}
+
+
+/* انتخاب طبقه در فرم مشاور؛ مثل موقعیت/فاز، ساده و هماهنگ */
+.property-specs .floor-field{overflow:visible;position:relative;}
+.property-specs .floor-field #floor{display:block!important;appearance:auto;-webkit-appearance:menulist;background:transparent!important;color:#2d261f;font-size:16px!important;font-weight:900;text-align:right;direction:rtl;}
+.property-specs .floor-field #floor:focus{outline:0;}
+
+</style>
+<style id="home-hamburger-drawer-css">
+.home-menu-backdrop{
+  position:fixed;inset:0;background:rgba(28,22,16,.42);
+  opacity:0;visibility:hidden;transition:.22s ease;z-index:998;
+  backdrop-filter:blur(2px);
+}
+.home-menu-drawer{
+  position:fixed;top:0;right:0;width:min(82vw,330px);height:100dvh;
+  background:linear-gradient(180deg,#fffdf9 0%,#fff8ef 100%);
+  border-left:1px solid rgba(214,185,137,.48);
+  box-shadow:-18px 0 45px rgba(55,38,18,.18);
+  transform:translateX(105%);transition:.26s cubic-bezier(.2,.8,.2,1);
+  z-index:999;display:flex;flex-direction:column;padding:18px 16px calc(18px + env(safe-area-inset-bottom));
+}
+body.home-menu-open{overflow:hidden;}
+body.home-menu-open .home-menu-backdrop{opacity:1;visibility:visible;}
+body.home-menu-open .home-menu-drawer{transform:translateX(0);}
+.home-menu-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;}
+.home-menu-brand{display:flex;align-items:center;gap:10px;min-width:0;}
+.home-menu-brand img{width:42px;height:42px;border-radius:13px;object-fit:contain;background:#fff;border:1px solid rgba(220,199,169,.7);padding:5px;}
+.home-menu-brand strong{display:block;font-size:14.5px;font-weight:950;color:#2d251d;line-height:1.35;}
+.home-menu-brand small{display:block;font-size:10.5px;font-weight:750;color:#937b5e;margin-top:2px;}
+.home-menu-close{width:38px;height:38px;border-radius:14px;border:1px solid rgba(218,197,168,.78);background:#fff;color:#7c6040;font-size:23px;line-height:1;display:flex;align-items:center;justify-content:center;}
+.home-menu-user{border:1px solid rgba(221,198,164,.72);background:#fff;border-radius:18px;padding:12px;margin-bottom:12px;}
+.home-menu-user b{display:block;font-size:13px;color:#2b241e;margin-bottom:4px;}
+.home-menu-user span{font-size:11.5px;color:#8a7560;font-weight:700;}
+.home-menu-links{display:grid;gap:9px;margin-top:4px;}
+.home-menu-link{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:10px 12px;border-radius:16px;text-decoration:none!important;color:#302821!important;background:#fff;border:1px solid rgba(222,202,174,.68);box-shadow:0 7px 18px rgba(77,51,25,.045);}
+.home-menu-link span{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:900;}
+.home-menu-link svg{width:22px;height:22px;stroke:#b9843e;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;}
+.home-menu-link i{font-style:normal;color:#b09471;font-size:20px;}
+.home-menu-call{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:15px;background:linear-gradient(180deg,#d7a95f 0%,#b87b31 100%);color:#fff!important;text-decoration:none!important;font-size:13.5px;font-weight:950;box-shadow:0 10px 24px rgba(155,96,33,.18);}
+.home-menu-call svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;}
+
+/* Divar-style advisor submit form - Sadaf */
+.advisor-submit-head{margin:12px 0 12px;padding:16px 14px;border-radius:24px;background:linear-gradient(180deg,#fff9ef 0%,#fff 100%);border:1px solid rgba(221,199,166,.78);box-shadow:0 12px 30px rgba(63,40,18,.055)}
+.advisor-submit-kicker{display:inline-flex;align-items:center;gap:7px;margin-bottom:8px;padding:6px 10px;border-radius:999px;background:#fff;border:1px solid rgba(215,185,139,.75);color:#9a6a2c;font-size:10.8px;font-weight:950}
+.advisor-submit-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:#c89342;box-shadow:0 0 0 5px rgba(200,147,66,.13)}
+.advisor-submit-head h1{margin:0 0 7px;font-size:20px;line-height:1.5;color:#251f18;font-weight:950;text-align:right}
+.advisor-submit-head p{margin:0;color:#816b55;font-size:11.8px;font-weight:850;line-height:1.9}
+.advisor-submit-status{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 0}.advisor-submit-status span{display:flex;flex-direction:column;gap:3px;padding:10px 7px;border-radius:17px;background:#fff;border:1px solid rgba(222,201,172,.78);box-shadow:0 8px 20px rgba(65,42,18,.04);text-align:center;color:#8a735c;font-size:10.5px;font-weight:900}.advisor-submit-status b{font-size:13px;color:#2c241c;font-weight:950}.advisor-form-section{margin:0 0 12px;padding:13px;border-radius:24px;background:#fff;border:1px solid rgba(220,201,176,.75);box-shadow:0 10px 26px rgba(65,42,18,.045)}.advisor-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}.advisor-section-title h2{margin:0;font-size:15px;color:#2a231d;font-weight:950}.advisor-section-title small{color:#9a8066;font-size:10.6px;font-weight:850;white-space:nowrap}.advisor-step-num{width:28px;height:28px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:#fff7ea;border:1px solid rgba(200,147,66,.35);color:#a66e24;font-size:12px;font-weight:950;margin-left:7px}.advisor-type-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.advisor-field-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.advisor-form-section .field{margin:0 0 10px;padding:10px 11px 9px;border-radius:19px;background:#fffdf9;border:1px solid rgba(220,201,176,.82);box-shadow:none}.advisor-form-section .field label{margin:0 0 6px;color:#99672c;font-size:10.8px;font-weight:950}.advisor-form-section .field input,.advisor-form-section .field select,.advisor-form-section .field textarea{width:100%;min-height:38px;border:0!important;background:transparent!important;padding:0!important;border-radius:0!important;font-size:13.2px!important;font-weight:900;color:#2d261f;box-shadow:none!important;outline:0;font-family:inherit}.advisor-form-section .field textarea{min-height:92px;line-height:1.9;padding-top:4px!important}.advisor-form-section .field:focus-within{background:#fff;border-color:rgba(190,130,45,.92);box-shadow:0 0 0 3px rgba(200,147,66,.13)}.advisor-type-chip{height:46px;border-radius:18px;border:1px solid rgba(220,201,176,.9);background:#fffdf9;color:#76614c;font-size:12px;font-weight:950;font-family:inherit}.advisor-type-chip.active{background:#c89342;color:#fff;border-color:#c89342;box-shadow:0 8px 18px rgba(200,147,66,.22)}.advisor-tip-box{margin-top:10px;padding:11px 12px;border-radius:18px;background:#fff8ed;border:1px solid rgba(222,198,162,.75);color:#866b52;font-size:11px;font-weight:850;line-height:1.9}.advisor-tip-box b{color:#a66e24}.advisor-quality{display:grid;gap:8px;margin-top:4px}.advisor-quality span{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:16px;background:#fffdf9;border:1px solid rgba(222,201,172,.72);color:#826b55;font-size:11px;font-weight:900}.advisor-quality i{width:20px;height:20px;border-radius:9px;background:#fff3df;color:#b47a30;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-weight:950;flex:none}.advisor-upload-note{margin-top:10px;color:#8a735d;font-size:10.8px;font-weight:850;line-height:1.8}.submit-actions{grid-template-columns:1.2fr .8fr!important}.btn-primary{background:linear-gradient(135deg,#c89342,#b77b2f)!important}.btn-primary:after{content:"‹";font-size:20px;margin-right:6px;transform:rotate(180deg)}@media(max-width:380px){.advisor-field-grid{grid-template-columns:1fr 1fr;gap:8px}.advisor-submit-status span{font-size:10px;padding:9px 5px}.advisor-section-title small{display:none}.advisor-form-section{padding:12px}.advisor-submit-head h1{font-size:18.5px}}
+
+</style>
+
+<style id="sadaf-fav-heart-fill-fix">
+/* علاقه‌مندی فعال: خود قلب روشن می‌شود؛ نقطه/نشان کناری حذف است */
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites::after,
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites:after{
+  content:none!important;
+  display:none!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites{
+  color:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites .icon{
+  color:#c89342!important;
+  stroke:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites .icon path{
+  fill:#c89342!important;
+  stroke:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites small{
+  color:#c89342!important;
+  font-weight:950!important;
+}
+
+/* Divar-style advisor submit form - Sadaf */
+.advisor-submit-head{margin:12px 0 12px;padding:16px 14px;border-radius:24px;background:linear-gradient(180deg,#fff9ef 0%,#fff 100%);border:1px solid rgba(221,199,166,.78);box-shadow:0 12px 30px rgba(63,40,18,.055)}
+.advisor-submit-kicker{display:inline-flex;align-items:center;gap:7px;margin-bottom:8px;padding:6px 10px;border-radius:999px;background:#fff;border:1px solid rgba(215,185,139,.75);color:#9a6a2c;font-size:10.8px;font-weight:950}
+.advisor-submit-kicker:before{content:"";width:7px;height:7px;border-radius:50%;background:#c89342;box-shadow:0 0 0 5px rgba(200,147,66,.13)}
+.advisor-submit-head h1{margin:0 0 7px;font-size:20px;line-height:1.5;color:#251f18;font-weight:950;text-align:right}
+.advisor-submit-head p{margin:0;color:#816b55;font-size:11.8px;font-weight:850;line-height:1.9}
+.advisor-submit-status{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 0}.advisor-submit-status span{display:flex;flex-direction:column;gap:3px;padding:10px 7px;border-radius:17px;background:#fff;border:1px solid rgba(222,201,172,.78);box-shadow:0 8px 20px rgba(65,42,18,.04);text-align:center;color:#8a735c;font-size:10.5px;font-weight:900}.advisor-submit-status b{font-size:13px;color:#2c241c;font-weight:950}.advisor-form-section{margin:0 0 12px;padding:13px;border-radius:24px;background:#fff;border:1px solid rgba(220,201,176,.75);box-shadow:0 10px 26px rgba(65,42,18,.045)}.advisor-section-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px}.advisor-section-title h2{margin:0;font-size:15px;color:#2a231d;font-weight:950}.advisor-section-title small{color:#9a8066;font-size:10.6px;font-weight:850;white-space:nowrap}.advisor-step-num{width:28px;height:28px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;background:#fff7ea;border:1px solid rgba(200,147,66,.35);color:#a66e24;font-size:12px;font-weight:950;margin-left:7px}.advisor-type-row{display:grid;grid-template-columns:1fr 1fr;gap:9px}.advisor-field-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.advisor-form-section .field{margin:0 0 10px;padding:10px 11px 9px;border-radius:19px;background:#fffdf9;border:1px solid rgba(220,201,176,.82);box-shadow:none}.advisor-form-section .field label{margin:0 0 6px;color:#99672c;font-size:10.8px;font-weight:950}.advisor-form-section .field input,.advisor-form-section .field select,.advisor-form-section .field textarea{width:100%;min-height:38px;border:0!important;background:transparent!important;padding:0!important;border-radius:0!important;font-size:13.2px!important;font-weight:900;color:#2d261f;box-shadow:none!important;outline:0;font-family:inherit}.advisor-form-section .field textarea{min-height:92px;line-height:1.9;padding-top:4px!important}.advisor-form-section .field:focus-within{background:#fff;border-color:rgba(190,130,45,.92);box-shadow:0 0 0 3px rgba(200,147,66,.13)}.advisor-type-chip{height:46px;border-radius:18px;border:1px solid rgba(220,201,176,.9);background:#fffdf9;color:#76614c;font-size:12px;font-weight:950;font-family:inherit}.advisor-type-chip.active{background:#c89342;color:#fff;border-color:#c89342;box-shadow:0 8px 18px rgba(200,147,66,.22)}.advisor-tip-box{margin-top:10px;padding:11px 12px;border-radius:18px;background:#fff8ed;border:1px solid rgba(222,198,162,.75);color:#866b52;font-size:11px;font-weight:850;line-height:1.9}.advisor-tip-box b{color:#a66e24}.advisor-quality{display:grid;gap:8px;margin-top:4px}.advisor-quality span{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:16px;background:#fffdf9;border:1px solid rgba(222,201,172,.72);color:#826b55;font-size:11px;font-weight:900}.advisor-quality i{width:20px;height:20px;border-radius:9px;background:#fff3df;color:#b47a30;display:inline-flex;align-items:center;justify-content:center;font-style:normal;font-weight:950;flex:none}.advisor-upload-note{margin-top:10px;color:#8a735d;font-size:10.8px;font-weight:850;line-height:1.8}.submit-actions{grid-template-columns:1.2fr .8fr!important}.btn-primary{background:linear-gradient(135deg,#c89342,#b77b2f)!important}.btn-primary:after{content:"‹";font-size:20px;margin-right:6px;transform:rotate(180deg)}@media(max-width:380px){.advisor-field-grid{grid-template-columns:1fr 1fr;gap:8px}.advisor-submit-status span{font-size:10px;padding:9px 5px}.advisor-section-title small{display:none}.advisor-form-section{padding:12px}.advisor-submit-head h1{font-size:18.5px}}
+
+
+/* Fix iPhone/Safari auto-zoom on ad forms and filters */
+@media (max-width: 768px){
+  input, select, textarea,
+  .field input, .field select, .field textarea,
+  .property-specs .field input, .property-specs .field select, .property-specs .field textarea,
+  .advisor-form-section .field input, .advisor-form-section .field select, .advisor-form-section .field textarea,
+  .filter-box input, .filter-box select, .search-box input,
+  .filter-panel input, .filter-panel select, .ads-filter input, .ads-filter select{
+    font-size:16px !important;
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
+  }
+}
+</style>
+<script src="private-guard.js?v=privacy-separate-20260611"></script>
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar topbar-lux">
+  <div class="brand-wrap lux-brand">
+<img alt="لوگو" class="brand-logo" src="logo.png"/>
+<div class="brand-copy"><div class="brand-text">املاک صدف پردیس</div><small>ثبت ملک جدید</small></div>
+</div>
+  <button aria-controls="homeMenuDrawer" aria-expanded="false" aria-label="منو" class="menu-btn lux-menu-btn" type="button"><span></span><span></span><span></span></button>
+
+
+
+</header>
+<div class="home-menu-backdrop" data-home-menu-close=""></div>
+<aside aria-hidden="true" aria-label="منوی خانه" class="home-menu-drawer" id="homeMenuDrawer">
+<div class="home-menu-head">
+<div class="home-menu-brand">
+<img alt="لوگو" src="logo.png"/>
+<div><strong>املاک صدف پردیس</strong><small>دسترسی سریع</small></div>
+</div>
+<button aria-label="بستن منو" class="home-menu-close" data-home-menu-close="" type="button">×</button>
+</div>
+<div class="home-menu-user">
+<b>سلام، به صدف خوش آمدید</b>
+<span>برای مدیریت آگهی‌های مشاور و پیگیری مشتریان از گزینه‌های زیر استفاده کنید.</span>
+</div>
+<nav class="home-menu-links">
+<a class="home-menu-link" href="advisor-submit-property.html"><span><svg viewbox="0 0 24 24"><path d="M12 5v14"></path><path d="M5 12h14"></path><path d="M4 20h16"></path></svg>ثبت آگهی مشاور</span><i>‹</i></a>
+<a class="home-menu-link" href="phase-guide.html"><span><svg viewbox="0 0 24 24"><path d="M5 20V7l7-4 7 4v13"></path><path d="M8 20v-4h3v4M13 20v-4h3v4"></path><path d="M8.2 9.5h2M13.8 9.5h2M8.2 12.5h2M13.8 12.5h2"></path></svg>معرفی فازهای پردیس</span><i>‹</i></a>
+<a class="home-menu-link" href="consultants.html"><span><svg viewbox="0 0 24 24"><circle cx="9" cy="8" r="3.2"></circle><path d="M3.8 20c.9-3.6 3.2-5.4 5.2-5.4s4.3 1.8 5.2 5.4"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M14.8 15.5c2.3.3 4.1 1.8 4.9 4.5"></path></svg>معرفی مشاورین صدف</span><i>‹</i></a>
+<a class="home-menu-link" href="magazine.html"><span><svg viewbox="0 0 24 24"><path d="M5 5.5h10.5A3.5 3.5 0 0 1 19 9v9.5H7A2 2 0 0 1 5 16.5v-11z"></path><path d="M8 9h7M8 12h7M8 15h4"></path></svg>مجله</span><i>‹</i></a>
+<a class="home-menu-link" href="about.html"><span><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 10.5v5.2M12 7.4h.01"></path></svg>درباره ما</span><i>‹</i></a>
+<a class="home-menu-link" href="advisor-login.html"><span><svg viewbox="0 0 24 24"><path d="M10 17l5-5-5-5"></path><path d="M15 12H4"></path><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"></path></svg>ورود مشاوران صدف</span><i>‹</i></a>
+</nav>
+<a class="home-menu-call" href="tel:+982176240118"><svg viewbox="0 0 24 24"><path d="M6.6 4.8 9 4.2l2 4.5-1.5 1.1c1 2 2.6 3.6 4.7 4.7l1.1-1.5 4.5 2-.6 2.4c-.2.8-.9 1.3-1.7 1.2C10.9 18 6 13.1 5.4 6.5c-.1-.8.4-1.5 1.2-1.7z"></path></svg>تماس با املاک صدف</a>
+</aside>
+<main class="page-content page-content-lux">
+<section class="advisor-submit-head">
+  <div class="advisor-submit-kicker">ثبت آگهی مشاور صدف</div>
+  <h1>ثبت آگهی جدید</h1>
+  <p>فرم را مرحله‌ای و دقیق پر کنید؛ آگهی بعد از ثبت مستقیم در سایت منتشر می‌شود و صفحه اختصاصی سئویی خودش را دارد.</p>
+  <div class="advisor-submit-status" aria-label="وضعیت سهمیه ثبت آگهی">
+    <span><b>۲ از ۳</b>ثبت آگهی امروز</span>
+    <span><b>۰ از ۱</b>ویترین امروز</span>
+    <span><b>۱ از ۲</b>نردبان امروز</span>
+  </div>
+</section>
+<form id="propertyForm" novalidate="">
+<section class="advisor-form-section">
+  <div class="advisor-section-title"><h2><span class="advisor-step-num">۱</span>نوع آگهی</h2><small>اول نوع معامله را مشخص کنید</small></div>
+  <div aria-label="نوع معامله" class="advisor-type-row" role="tablist">
+    <button class="type-chip advisor-type-chip active" data-type="فروش" type="button">فروش</button>
+    <button class="type-chip advisor-type-chip" data-type="رهن‌واجاره" type="button">رهن و اجاره</button>
+  </div>
+  <input id="dealType" type="hidden" value="فروش"/>
+</section>
+<section class="advisor-form-section property-specs">
+  <div class="advisor-section-title"><h2><span class="advisor-step-num">۲</span>مشخصات اصلی فایل</h2><small>مشابه مسیر آشنای دیوار</small></div>
+  <div class="field"><label for="title">عنوان آگهی</label><input autocomplete="off" id="title" placeholder="مثلاً آپارتمان ۱۲۰ متری فاز ۲" required=""/><div class="error" id="titleErr">عنوان آگهی را وارد کنید.</div></div>
+  <div class="advisor-field-grid">
+    <div class="field"><label for="phase">موقعیت / فاز</label><select id="phase" required=""><option value="">انتخاب فاز</option><option>فاز ۱</option><option>فاز ۲</option><option>فاز ۳</option><option>فاز ۴</option><option>فاز ۵</option><option>فاز ۶</option><option>فاز ۷</option><option>فاز ۸</option><option>فاز ۹</option><option>فاز ۱۰</option><option>فاز ۱۱</option></select><div class="error" id="phaseErr">فاز ملک را انتخاب کنید.</div></div>
+    <div class="field"><label for="propertyType">نوع ملک</label><select id="propertyType"><option>آپارتمان</option><option>ویلایی</option><option>زمین</option><option>تجاری</option><option>اداری</option></select></div>
+  </div>
+  <div class="advisor-field-grid">
+    <div class="field"><label for="area">متراژ</label><input id="area" inputmode="numeric" placeholder="مثلاً ۱۲۰" required=""/><div class="error" id="areaErr">متراژ را وارد کنید.</div></div>
+    <div class="field"><label for="rooms">تعداد خواب</label><select id="rooms"><option>بدون خواب</option><option>۱ خواب</option><option selected="">۲ خواب</option><option>۳ خواب</option><option>۴ خواب و بیشتر</option></select></div>
+  </div>
+  <div class="advisor-field-grid">
+    <div class="field floor-field"><label for="floor">طبقه</label><select id="floor" required=""><option value="" selected="">انتخاب طبقه</option><option value="همکف">همکف</option><option value="1">۱</option><option value="2">۲</option><option value="3">۳</option><option value="4">۴</option><option value="5">۵</option><option value="6">۶</option><option value="7">۷</option><option value="8">۸</option><option value="9">۹</option><option value="10">۱۰</option><option value="11">۱۱</option><option value="12">۱۲</option><option value="13">۱۳</option><option value="14">۱۴</option><option value="15">۱۵</option></select><div class="error" id="floorErr">طبقه را انتخاب کنید.</div></div>
+    <div class="field"><label for="parking">پارکینگ</label><select id="parking"><option>دارد</option><option>ندارد</option></select></div>
+  </div>
+</section>
+<section class="advisor-form-section">
+  <div class="advisor-section-title"><h2><span class="advisor-step-num">۳</span>قیمت‌گذاری</h2><small>اعداد به تومان ثبت شوند</small></div>
+  <div class="field"><label for="price" id="priceLabel">قیمت کل</label><input id="price" class="toman-input" inputmode="numeric" autocomplete="off" placeholder="مثلاً ۶,۰۰۰,۰۰۰,۰۰۰ تومان" required=""/><div class="amount-words" id="priceWords"></div><div class="error" id="priceErr">قیمت کل را وارد کنید.</div></div>
+  <div class="field rent-only" id="rentAmountField" style="display:none"><label for="rentAmount">مبلغ اجاره</label><input id="rentAmount" class="toman-input" inputmode="numeric" autocomplete="off" placeholder="مثلاً ۱۵,۰۰۰,۰۰۰ تومان"/><div class="amount-words" id="rentAmountWords"></div><div class="error" id="rentAmountErr">مبلغ اجاره را وارد کنید.</div></div>
+  <div class="advisor-tip-box"><b>نکته صدف:</b> قیمت‌گذاری دقیق‌تر باعث می‌شود فایل در مقایسه هوشمند و پیشنهادهای مشتری بهتر دیده شود.</div>
+</section>
+<section class="advisor-form-section">
+  <div class="advisor-section-title"><h2><span class="advisor-step-num">۴</span>توضیحات</h2></div>
+  <div class="field"><label for="description">توضیحات</label><textarea id="description" placeholder="توضیحات فایل؛ مثل محدوده کلی، نام پروژه، نور، بازسازی، امکانات، وضعیت سند، زمان بازدید و نکات مهم"></textarea></div>
+  <div class="field"><label for="advisorValue">چرا این فایل ارزش دیدن دارد؟</label><textarea id="advisorValue" placeholder="نظر مشاور درباره ارزش فایل؛ مثلاً قیمت مناسب نسبت به فاز، نقشه خوب، نقدشوندگی یا مناسب سکونت بودن"></textarea></div>
+</section>
+<section class="advisor-form-section">
+  <div class="advisor-section-title"><h2><span class="advisor-step-num">۵</span>تصاویر ملک</h2><small>حداکثر ۵ عکس</small></div>
+  <label class="upload-box" for="images"><div class="upload-copy"><strong>افزودن تصاویر ملک</strong><small>پذیرایی، آشپزخانه، اتاق‌ها، سرویس‌ها و نمای ساختمان را با نور مناسب انتخاب کنید.</small><div class="upload-hint-row"><span>حداکثر ۵ عکس</span><span>اولین عکس، عکس اصلی آگهی</span></div></div><input accept="image/*" id="images" multiple="" type="file"/></label>
+  <div class="advisor-upload-note">برای نمایش بهتر آگهی، عکس اصلی واضح و چند عکس واقعی از فضای ملک انتخاب کنید.</div>
+  <div class="preview-row" id="previewRow"></div>
+</section>
+<div class="publish-validation-summary" id="publishValidationSummary" role="alert" aria-live="polite"></div>
+<div class="submit-actions">
+  <button class="btn-primary" type="submit">ثبت و انتشار آگهی</button>
+  <a class="btn-secondary" href="advisor-profile.html">بازگشت</a>
+</div>
+</form>
+</main>
+<nav class="bottom-nav">
+<a class="nav-item" href="advisor-profile.html"><svg class="icon" viewbox="0 0 24 24"><circle cx="12" cy="8" r="3.8"></circle><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"></path></svg><small>پنل مشاور</small></a>
+<a class="nav-item" href="favorites.html"><svg class="icon" viewbox="0 0 24 24"><path d="M12 20.8s-7.8-4.7-7.8-10.7A4.9 4.9 0 0 1 12 6a4.9 4.9 0 0 1 7.8 4.1c0 6-7.8 10.7-7.8 10.7z"></path></svg><small>علاقه‌مندی‌ها</small></a>
+<a class="nav-item" href="ads.html"><svg class="icon" viewbox="0 0 24 24"><rect height="12" rx="1.2" width="14" x="5" y="8"></rect><path d="M8 8V5.2h8V8"></path><path d="M9.2 14h5.6"></path></svg><small>آگهی‌ها</small></a>
+<a class="nav-item" href="messages.html"><svg class="icon" viewbox="0 0 24 24"><path d="M5 6.5h14v9H9l-4 3v-12z"></path><path d="M8.2 10h7.6"></path><path d="M8.2 13h5"></path></svg><small>پیام‌ها</small></a>
+<a class="nav-item" href="index.html"><svg class="icon" viewbox="0 0 24 24"><path d="M3.5 11.5 12 4.5l8.5 7v8.2a.8.8 0 0 1-.8.8h-5.1v-6H9.4v6H4.3a.8.8 0 0 1-.8-.8z"></path><path d="M9.4 20.5v-6h5.2v6"></path></svg><small>خانه</small></a>
+</nav>
+<div class="toast" id="toast">آگهی با موفقیت منتشر شد.</div>
+</div>
+<script>
+(function(){
+  var behaviorKey='sadafUserBehavior', profileKey='sadafProfileData', draftKey='sadafPendingPropertyAfterLogin';
+  function load(key){try{return JSON.parse(localStorage.getItem(key)||'{}')||{};}catch(e){return {};}}
+  function save(key,data){try{localStorage.setItem(key,JSON.stringify(data));}catch(e){}}
+  function toEnglishDigits(str){
+    var fa='۰۱۲۳۴۵۶۷۸۹', ar='٠١٢٣٤٥٦٧٨٩';
+    return String(str||'').replace(/[۰-۹]/g,function(d){return fa.indexOf(d);}).replace(/[٠-٩]/g,function(d){return ar.indexOf(d);});
+  }
+  function toPersianDigits(str){return String(str||'').replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[Number(d)];});}
+  function tomanDigits(str){return toEnglishDigits(str).replace(/[^0-9]/g,'').replace(/^0+(?=\d)/,'');}
+  function formatTomanValue(str){
+    var digits=tomanDigits(str);
+    if(!digits) return '';
+    return toPersianDigits(Number(digits).toLocaleString('en-US'))+' تومان';
+  }
+  function threeDigitWords(num){
+    var ones=['','یک','دو','سه','چهار','پنج','شش','هفت','هشت','نه'];
+    var teens=['ده','یازده','دوازده','سیزده','چهارده','پانزده','شانزده','هفده','هجده','نوزده'];
+    var tens=['','','بیست','سی','چهل','پنجاه','شصت','هفتاد','هشتاد','نود'];
+    var hundreds=['','صد','دویست','سیصد','چهارصد','پانصد','ششصد','هفتصد','هشتصد','نهصد'];
+    var n=Number(num)||0, parts=[];
+    var h=Math.floor(n/100), r=n%100;
+    if(h) parts.push(hundreds[h]);
+    if(r>=10 && r<20){parts.push(teens[r-10]);}
+    else{var t=Math.floor(r/10), o=r%10; if(t) parts.push(tens[t]); if(o) parts.push(ones[o]);}
+    return parts.join(' و ');
+  }
+  function numberToPersianWords(str){
+    var digits=tomanDigits(str);
+    if(!digits) return '';
+    if(digits.length>18) return 'عدد واردشده خیلی بزرگ است';
+    var scales=['','هزار','میلیون','میلیارد','هزار میلیارد','میلیون میلیارد'];
+    var groups=[];
+    while(digits.length){groups.unshift(digits.slice(-3)); digits=digits.slice(0,-3);}
+    var words=[];
+    groups.forEach(function(g,i){
+      var n=Number(g); if(!n) return;
+      var scale=scales[groups.length-1-i]||'';
+      words.push(threeDigitWords(n)+(scale?' '+scale:''));
+    });
+    return words.length?words.join(' و ')+' تومان':'';
+  }
+  function updateAmountWords(id){
+    var el=document.getElementById(id), box=document.getElementById(id+'Words'); if(!el||!box) return;
+    var words=numberToPersianWords(el.value);
+    box.textContent=words;
+    box.classList.toggle('show',!!words);
+  }
+  function rawTomanValue(id){var el=document.getElementById(id); return el?tomanDigits(el.value):'';}
+  function bindTomanInputs(){
+    ['price','rentAmount'].forEach(function(id){
+      var el=document.getElementById(id); if(!el) return;
+      el.addEventListener('input',function(){
+        var formatted=formatTomanValue(el.value);
+        el.value=formatted;
+        updateAmountWords(id);
+        try{el.setSelectionRange(el.value.length,el.value.length);}catch(e){}
+      });
+      el.addEventListener('blur',function(){el.value=formatTomanValue(el.value);updateAmountWords(id);});
+      updateAmountWords(id);
+    });
+  }
+  function recordOwner(){
+    var isAdvisor=localStorage.getItem('sadafAdvisorLoggedIn')==='1' || localStorage.getItem('sadafUserRole')==='advisor';
+    var b=load(behaviorKey);
+    if(isAdvisor){
+      if(!b.firstSignal){b.firstSignal='advisorAd';b.firstAt=Date.now();}
+      b.advisorAd=Number(b.advisorAd||0)+1; b.lastSignal='advisorAd'; b.lastAt=Date.now();
+      save(behaviorKey,b);
+      return;
+    }
+    if(!b.firstSignal){b.firstSignal='owner';b.firstAt=Date.now();}
+    b.owner=Number(b.owner||0)+1; b.lastSignal='owner'; b.lastAt=Date.now();
+    b.role='owner';
+    save(behaviorKey,b);
+    var p=load(profileKey);
+    p.role='owner';
+    p.roleAuto=true;
+    p.roleSource='property';
+    save(profileKey,p);
+    localStorage.removeItem('sadafPendingOwnerFlow');
+  }
+  function updateDealFields(){
+    var type=document.getElementById('dealType').value;
+    var isRent=type==='رهن‌واجاره';
+    var priceLabel=document.getElementById('priceLabel');
+    var price=document.getElementById('price');
+    var priceErr=document.getElementById('priceErr');
+    var rentField=document.getElementById('rentAmountField');
+    if(priceLabel){priceLabel.textContent=isRent?'مبلغ ودیعه':'قیمت کل';}
+    if(price){price.placeholder=isRent?'مثلاً ۸۰۰,۰۰۰,۰۰۰ تومان':'مثلاً ۶,۰۰۰,۰۰۰,۰۰۰ تومان';}
+    if(priceErr){priceErr.textContent=isRent?'مبلغ ودیعه را وارد کنید.':'قیمت کل را وارد کنید.';}
+    if(rentField){rentField.style.display=isRent?'block':'none';}
+  }
+  document.querySelectorAll('.type-chip').forEach(function(btn){
+    btn.addEventListener('click',function(){document.querySelectorAll('.type-chip').forEach(function(x){x.classList.remove('active')});btn.classList.add('active');document.getElementById('dealType').value=btn.dataset.type;updateDealFields();});
+  });
+  updateDealFields();
+  bindTomanInputs();
+  var preview=document.getElementById('previewRow');
+  var selectedThumb='';
+  document.getElementById('images').addEventListener('change',function(){
+    preview.innerHTML=''; selectedThumb='';
+    Array.prototype.slice.call(this.files||[],0,5).forEach(function(file,idx){
+      var reader=new FileReader();
+      reader.onload=function(e){
+        if(idx===0){
+          var thumbImg=new Image();
+          thumbImg.onload=function(){
+            try{
+              var max=720, w=thumbImg.width, h=thumbImg.height, ratio=Math.min(1,max/Math.max(w,h));
+              var canvas=document.createElement('canvas'); canvas.width=Math.round(w*ratio); canvas.height=Math.round(h*ratio);
+              var ctx=canvas.getContext('2d'); ctx.drawImage(thumbImg,0,0,canvas.width,canvas.height);
+              selectedThumb=canvas.toDataURL('image/jpeg',0.72);
+            }catch(err){selectedThumb='';}
+          };
+          thumbImg.src=e.target.result;
+        }
+        var img=document.createElement('img');img.src=e.target.result;preview.appendChild(img)
+      };
+      reader.readAsDataURL(file);
+    });
+  });
+
+  function initFloorStrip(){
+    var hidden=document.getElementById('floor');
+    var field=document.querySelector('.floor-field');
+    var trigger=document.getElementById('floorTrigger');
+    var options=document.querySelectorAll('.floor-option');
+    if(!hidden || !field || !trigger || !options.length) return;
+    function labelFor(value){return value==='همکف' ? 'همکف' : 'طبقه '+toFa(value);}
+    function closeList(){field.classList.remove('open'); trigger.setAttribute('aria-expanded','false');}
+    function toggleList(){var open=!field.classList.contains('open'); field.classList.toggle('open',open); trigger.setAttribute('aria-expanded',open?'true':'false');}
+    function setFloor(value){
+      hidden.value=value;
+      trigger.textContent=labelFor(value);
+      options.forEach(function(btn){btn.classList.toggle('active',btn.getAttribute('data-floor')===value);});
+    }
+    trigger.addEventListener('click',function(e){e.preventDefault(); toggleList();});
+    options.forEach(function(btn){
+      btn.addEventListener('click',function(e){e.preventDefault(); setFloor(btn.getAttribute('data-floor')||'همکف'); closeList();});
+    });
+    document.addEventListener('click',function(e){ if(!field.contains(e.target)) closeList(); });
+    setFloor(hidden.value || 'همکف');
+  }
+  initFloorStrip();
+  function val(id){var el=document.getElementById(id);return el?el.value.trim():'';}
+  function profileOwner(){var p=load(profileKey);var advisorPhone=String(localStorage.getItem('sadafAdvisorPhone')||p.advisorPhone||p.phone||p.mobile||'').replace(/\D/g,'');return {name:(p.fullname||p.name||p.fullName||''), mobile:(p.mobile||p.phone||''), advisorPhone:advisorPhone};}
+  function showErr(id,show){var el=document.getElementById(id); if(el) el.style.display=show?'block':'none';}
+  function showPublishValidationSummary(items){
+    var box=document.getElementById('publishValidationSummary'); if(!box) return;
+    if(!items || !items.length){box.classList.remove('show');box.innerHTML='';return;}
+    box.innerHTML='<b>آگهی منتشر نشد؛ این موارد را کامل کنید:</b><span>'+items.join('، ')+'</span>';
+    box.classList.add('show');
+  }
+  function clearPublishValidationOnChange(){
+    var form=document.getElementById('propertyForm'); if(!form) return;
+    form.addEventListener('input',function(){showPublishValidationSummary([]);},true);
+    form.addEventListener('change',function(){showPublishValidationSummary([]);},true);
+  }
+  clearPublishValidationOnChange();
+  function isProfileLoggedIn(){return localStorage.getItem('sadafCustomerLoggedIn')==='1' || localStorage.getItem('sadafAdvisorLoggedIn')==='1';}
+  function currentFormData(){return {dealType:val('dealType'),title:val('title'),phase:val('phase'),propertyType:val('propertyType'),area:val('area'),rooms:val('rooms'),parking:val('parking'),floor:val('floor'),price:formatTomanValue(document.getElementById('price').value),priceRaw:rawTomanValue('price'),rentAmount:formatTomanValue(document.getElementById('rentAmount').value),rentAmountRaw:rawTomanValue('rentAmount'),address:'',description:val('description'),advisorValue:val('advisorValue'),thumbnail:selectedThumb||''};}
+  function savePropertyData(data){
+    var items=load('sadafSubmittedProperties'); if(!Array.isArray(items)) items=[];
+    var owner=profileOwner();
+    var now=new Date().toISOString();
+    var item={
+      id:'SP-'+Date.now(),
+      createdAt:now,
+      publishedAt:now,
+      updatedAt:now,
+      status:'فعال',
+      adStatus:'published',
+      expertStage:5,
+      expertStatus:'منتشر شده',
+      visitStatus:'در انتظار هماهنگی بازدید',
+      documentsStatus:'missing',
+      settlementStatus:'open',
+      isActive:true,
+      dealType:data.dealType,title:data.title,phase:data.phase,propertyType:data.propertyType,area:data.area,rooms:data.rooms,parking:data.parking,floor:data.floor,price:data.price,priceRaw:data.priceRaw,rentAmount:data.rentAmount,rentAmountRaw:data.rentAmountRaw,address:data.address,description:data.description,completeText:data.description,advisorValue:data.advisorValue,advisorNote:data.advisorValue,ownerName:owner.name,ownerMobile:owner.mobile,advisorPhone:owner.advisorPhone,createdByRole:'advisor',source:'advisor',fromAdvisor:true,advisorPanel:true,
+      thumbnail:data.thumbnail||''
+    };
+    items.unshift(item); save('sadafSubmittedProperties',items); localStorage.setItem('sadafLastPropertyId',item.id); recordOwner();
+    var toast=document.getElementById('toast'); if(toast) toast.classList.add('show');
+    setTimeout(function(){window.location.href='property-detail.html?id='+encodeURIComponent(item.id);},850);
+  }
+  function validatePropertyForm(){
+    var ok=true, missing=[];
+    [['title','titleErr','عنوان آگهی'],['phase','phaseErr','موقعیت / فاز'],['area','areaErr','متراژ'],['floor','floorErr','طبقه']].forEach(function(pair){
+      var bad=!val(pair[0]); showErr(pair[1],bad); if(bad){ok=false; missing.push(pair[2]);}
+    });
+    var priceBad=!rawTomanValue('price'); showErr('priceErr',priceBad); if(priceBad){ok=false; missing.push(val('dealType')==='رهن‌واجاره'?'مبلغ ودیعه':'قیمت کل');}
+    var isRent=val('dealType')==='رهن‌واجاره';
+    var rentBad=isRent && !rawTomanValue('rentAmount');
+    showErr('rentAmountErr',rentBad);
+    if(rentBad){ok=false; missing.push('مبلغ اجاره');}
+    showPublishValidationSummary(missing);
+    return ok;
+  }
+  function checkAutoSaveAfterLogin(){
+    try{
+      var params=new URLSearchParams(location.search);
+      if(params.get('autosaveProperty')!=='1' || !isProfileLoggedIn()) return;
+      var draft=JSON.parse(localStorage.getItem(draftKey)||'null');
+      if(!draft || !draft.title) return;
+      localStorage.removeItem(draftKey);
+      savePropertyData(draft);
+    }catch(e){}
+  }
+  checkAutoSaveAfterLogin();
+  document.getElementById('propertyForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!validatePropertyForm()) return;
+    var data=currentFormData();
+    if(!isProfileLoggedIn()){
+      try{localStorage.setItem(draftKey,JSON.stringify(data));}catch(err){}
+      window.location.href='advisor-login.html?next='+encodeURIComponent('advisor-submit-property.html?autosaveProperty=1');
+      return;
+    }
+    savePropertyData(data);
+  });
+})();
+</script>
+<script id="home-hamburger-drawer-js">
+(function(){
+  var btn=document.querySelector('.topbar .lux-menu-btn');
+  var drawer=document.getElementById('homeMenuDrawer');
+  if(!btn || !drawer) return;
+  var closers=document.querySelectorAll('[data-home-menu-close]');
+  function openMenu(){
+    document.body.classList.add('home-menu-open');
+    btn.setAttribute('aria-expanded','true');
+    drawer.setAttribute('aria-hidden','false');
+  }
+  function closeMenu(){
+    document.body.classList.remove('home-menu-open');
+    btn.setAttribute('aria-expanded','false');
+    drawer.setAttribute('aria-hidden','true');
+  }
+  btn.addEventListener('click',function(e){e.preventDefault();document.body.classList.contains('home-menu-open')?closeMenu():openMenu();});
+  closers.forEach(function(el){el.addEventListener('click',closeMenu);});
+  drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape') closeMenu();});
+})();
+</script>
+
+<script id="sadaf-bottom-message-badge-js">
+(function(){
+  var KEY='sadafAdvisorMessages';
+  function toFa(n){return String(n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[d];});}
+  function readThreads(){try{var data=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(data)?data:[];}catch(e){return [];}}
+  function unreadCount(){return readThreads().reduce(function(sum,t){return sum+Number(t&&t.unread||0);},0);}
+  function updateBadge(){
+    var item=document.querySelector('.bottom-nav .nav-item[href*="messages.html"]');
+    if(!item) return;
+    var badge=item.querySelector('.bottom-message-badge');
+    if(!badge){badge=document.createElement('span');badge.className='bottom-message-badge';item.appendChild(badge);}
+    var count=unreadCount();
+    if(count>0){badge.textContent=toFa(count>99?'99+':count);badge.classList.add('show');item.setAttribute('aria-label','پیام‌ها، '+count+' پیام خوانده‌نشده');}
+    else{badge.textContent='';badge.classList.remove('show');item.removeAttribute('aria-label');}
+  }
+  window.SadafUpdateBottomMessageBadge=updateBadge;
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',updateBadge); else updateBadge();
+  window.addEventListener('storage',function(e){if(e.key===KEY) updateBadge();});
+  setInterval(updateBadge,1200);
+})();
+</script>
+
+
+<script id="sadaf-bottom-favorites-state-js">
+(function(){
+  var KEY='sadafFavoriteListings';
+  function readFavs(){
+    try{var d=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(d)?d:[];}catch(e){return [];}
+  }
+  function updateFavNav(){
+    var has=readFavs().length>0;
+    document.querySelectorAll('.bottom-nav .nav-item[href*="favorites.html"]').forEach(function(item){
+      item.classList.toggle('has-favorites',has);
+      if(has){item.setAttribute('aria-label','علاقه‌مندی‌ها؛ فایل ذخیره‌شده دارید');}
+      else{item.removeAttribute('aria-label');}
+    });
+  }
+  function delayed(){setTimeout(updateFavNav,80);setTimeout(updateFavNav,260);}
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',updateFavNav); else updateFavNav();
+  window.addEventListener('storage',function(e){if(e.key===KEY) updateFavNav();});
+  document.addEventListener('click',function(e){
+    if(e.target.closest('.featured-fav-btn,.detail-fav-btn,.fav-remove,#clearFavs')) delayed();
+  },true);
+})();
+</script>
+
+</body>
+</html>
+<style>
+/* فقط فرم ثبت آگهی مشاور: بلندتر شدن کادر توضیحات */
+.advisor-form-section .field textarea#description{
+  min-height:230px!important;
+  height:230px!important;
+  resize:vertical;
+}
+</style>

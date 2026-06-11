@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<meta name="robots" content="noindex,nofollow"/>
+<title>مقایسه فایل‌ها | املاک صدف پردیس</title>
+<link href="style-v18-filter-icons-compact.css?v=20260609-compare-real" rel="stylesheet"/>
+<style>
+body{background:#fffdf8;color:#2e2822}
+main{padding-bottom:112px}
+.compare-head{margin:12px 0 14px;padding:18px 15px 16px;border-radius:26px;background:linear-gradient(180deg,#eadac4 0%,#f7eddf 52%,#fffaf2 100%);border:1px solid rgba(205,151,70,.26);text-align:right;position:relative;overflow:hidden;box-shadow:0 12px 30px rgba(72,48,22,.07)}
+.compare-head:before{content:"";position:absolute;inset:-72px auto auto -44px;width:170px;height:170px;border-radius:50%;background:rgba(205,151,70,.12)}
+.compare-head:after{content:"";position:absolute;right:15px;bottom:0;width:70px;height:3px;border-radius:99px;background:linear-gradient(90deg,#c8903d,#ead2a6)}
+.compare-kicker{position:relative;display:inline-flex;align-items:center;gap:6px;height:28px;border-radius:999px;background:rgba(255,255,255,.68);border:1px solid rgba(205,151,70,.26);color:#8d642d;font-size:10.4px;font-weight:950;padding:0 10px;margin-bottom:9px;box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
+.compare-kicker:before{content:"";width:6px;height:6px;border-radius:50%;background:#c8903d;box-shadow:0 0 0 4px rgba(200,144,61,.12)}
+.compare-head h1{position:relative;margin:0 0 7px;font-size:20.5px;line-height:1.55;color:#2b241e;font-weight:950;letter-spacing:-.2px}
+.compare-head p{position:relative;margin:0;color:#6c5947;font-size:11.7px;line-height:1.95;font-weight:760;max-width:96%}
+.priority-card,.summary-card,.compare-card,.empty-compare{margin:0 0 12px;padding:13px;border-radius:24px;background:#fff;border:1px solid rgba(226,207,181,.7);box-shadow:0 10px 26px rgba(58,40,20,.045)}
+.priority-card strong,.summary-card h2,.compare-card h2{display:block;margin:0 0 5px;color:#2f2822;font-size:14px;line-height:1.7;font-weight:950}
+.priority-card .hint,.compare-card .hint{display:block;margin:0 0 11px;color:#806b56;font-size:10.7px;line-height:1.85;font-weight:760}
+.priority-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;background:#fffaf3;border:1px solid rgba(232,216,195,.7);border-radius:20px;padding:7px}
+.priority-grid button{min-height:38px;border:1px solid rgba(220,201,176,.78);border-radius:14px;background:#fff;color:#71583f;font-size:10.7px;font-weight:900;box-shadow:none;appearance:none}
+.priority-grid button.active{background:linear-gradient(180deg,#cf9b4d 0%,#b9792f 100%);border-color:rgba(178,119,45,.35);color:#fff;box-shadow:0 6px 16px rgba(185,121,47,.16)}
+.summary-card{background:linear-gradient(180deg,#fffaf2 0%,#fff 100%)}
+.summary-card h2{display:flex;align-items:center;gap:7px;margin-bottom:10px}
+.summary-card h2:before{content:"";width:9px;height:9px;border-radius:50%;background:#c8903d;box-shadow:0 0 0 5px rgba(200,144,61,.1)}
+.summary-hero{border-radius:21px;background:linear-gradient(180deg,#fff4df 0%,#fffaf2 100%);border:1px solid rgba(205,151,70,.24);padding:12px;margin-bottom:10px;position:relative;overflow:hidden}
+.summary-hero:before{content:"";position:absolute;left:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:rgba(205,151,70,.1)}
+.summary-hero small{position:relative;display:block;color:#8a7059;font-size:10.3px;font-weight:900;margin-bottom:5px;line-height:1.7}
+.summary-hero strong{position:relative;display:block;color:#2d261f;font-size:14.2px;font-weight:950;line-height:1.8}
+.score-pill{position:relative;display:inline-flex;align-items:center;gap:5px;margin-top:7px;border-radius:999px;background:#fff;border:1px solid rgba(205,151,70,.32);color:#9b6728;padding:5px 9px;font-size:10.1px;font-weight:950}
+.summary-text{margin:0;color:#665240;font-size:11.4px;line-height:2;font-weight:780}
+.reason-list{display:grid;gap:7px;margin:10px 0 0;padding:0;list-style:none}
+.reason-list li{position:relative;border-radius:16px;background:#fff;border:1px solid rgba(232,216,195,.82);padding:9px 28px 9px 10px;color:#594b3e;font-size:10.8px;line-height:1.85;font-weight:800}
+.reason-list li:before{content:"✓";position:absolute;right:10px;top:9px;color:#b67b32;font-weight:950}
+.compare-card h2{margin-bottom:3px}
+.property-strip{display:grid;grid-template-columns:1fr;gap:9px;margin-top:10px}
+.compare-property{position:relative;display:grid;grid-template-columns:92px 1fr;align-items:stretch;border-radius:20px;background:#fffaf2;border:1px solid rgba(220,201,176,.72);overflow:hidden;min-height:92px}
+.compare-property img{width:92px;height:100%;min-height:92px;object-fit:cover;display:block}
+.compare-property-body{padding:10px 10px 9px 38px;min-width:0}
+.compare-property h3{margin:0 0 5px;color:#2e2822;font-size:12.2px;line-height:1.65;font-weight:950;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.compare-property small{display:block;color:#806a55;font-size:10.2px;font-weight:820;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.compare-remove{position:absolute;top:50%;left:9px;transform:translateY(-50%);width:30px;height:30px;border:1px solid rgba(205,151,70,.24);border-radius:999px;background:rgba(255,255,255,.94);color:#9b6b31;font-size:18px;font-weight:900;box-shadow:0 6px 16px rgba(48,30,12,.08)}
+.compare-score{display:inline-flex;margin-top:8px;border-radius:999px;background:#fff;border:1px solid rgba(205,151,70,.32);color:#9b6728;padding:4px 8px;font-size:9.8px;font-weight:950}
+.compare-actions{display:flex;align-items:center;gap:7px;margin-top:8px;flex-wrap:wrap}
+.compare-property{cursor:pointer;transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+.compare-property:active{transform:scale(.992)}
+.compare-property:focus-visible{outline:2px solid rgba(200,144,61,.45);outline-offset:3px}
+
+.benefit-line{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:7px}
+.benefit-tag{display:inline-flex;align-items:center;border-radius:999px;background:linear-gradient(180deg,#fff7e8 0%,#fff 100%);border:1px solid rgba(205,151,70,.28);color:#8f5f24;padding:4px 8px;font-size:9.7px;font-weight:950;line-height:1.6}
+.benefit-detail{color:#75624f;font-size:9.7px;font-weight:800;line-height:1.7}
+.empty-compare{text-align:center;padding:22px 16px;margin-bottom:112px;background:#fffaf3}
+.empty-compare strong{display:block;color:#2d2721;font-size:14px;margin-bottom:7px;font-weight:950}
+.empty-compare p{margin:0;color:#806a55;font-size:11.5px;line-height:1.9;font-weight:750}
+.empty-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:13px}
+.empty-actions a{height:42px;border-radius:16px;display:flex;align-items:center;justify-content:center;text-decoration:none!important;font-size:11.7px;font-weight:950}
+.empty-actions .primary{background:linear-gradient(180deg,#cf9b4d 0%,#b9792f 100%);color:#fff!important}
+.empty-actions .secondary{background:#fff;color:#8a5d24!important;border:1px solid rgba(205,151,70,.32)}
+@media(max-width:390px){.priority-grid{grid-template-columns:repeat(2,1fr)}.compare-head h1{font-size:19px}.compare-property{grid-template-columns:82px 1fr}.compare-property img{width:82px}.compare-property h3{font-size:11.5px}.summary-text,.reason-list li{font-size:10.5px}}
+</style>
+<style id="home-hamburger-drawer-css">
+.home-menu-backdrop{
+  position:fixed;inset:0;background:rgba(28,22,16,.42);
+  opacity:0;visibility:hidden;transition:.22s ease;z-index:998;
+  backdrop-filter:blur(2px);
+}
+.home-menu-drawer{
+  position:fixed;top:0;right:0;width:min(82vw,330px);height:100dvh;
+  background:linear-gradient(180deg,#fffdf9 0%,#fff8ef 100%);
+  border-left:1px solid rgba(214,185,137,.48);
+  box-shadow:-18px 0 45px rgba(55,38,18,.18);
+  transform:translateX(105%);transition:.26s cubic-bezier(.2,.8,.2,1);
+  z-index:999;display:flex;flex-direction:column;padding:18px 16px calc(18px + env(safe-area-inset-bottom));
+}
+body.home-menu-open{overflow:hidden;}
+body.home-menu-open .home-menu-backdrop{opacity:1;visibility:visible;}
+body.home-menu-open .home-menu-drawer{transform:translateX(0);}
+.home-menu-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;}
+.home-menu-brand{display:flex;align-items:center;gap:10px;min-width:0;}
+.home-menu-brand img{width:42px;height:42px;border-radius:13px;object-fit:contain;background:#fff;border:1px solid rgba(220,199,169,.7);padding:5px;}
+.home-menu-brand strong{display:block;font-size:14.5px;font-weight:950;color:#2d251d;line-height:1.35;}
+.home-menu-brand small{display:block;font-size:10.5px;font-weight:750;color:#937b5e;margin-top:2px;}
+.home-menu-close{width:38px;height:38px;border-radius:14px;border:1px solid rgba(218,197,168,.78);background:#fff;color:#7c6040;font-size:23px;line-height:1;display:flex;align-items:center;justify-content:center;}
+.home-menu-user{border:1px solid rgba(221,198,164,.72);background:#fff;border-radius:18px;padding:12px;margin-bottom:12px;}
+.home-menu-user b{display:block;font-size:13px;color:#2b241e;margin-bottom:4px;}
+.home-menu-user span{font-size:11.5px;color:#8a7560;font-weight:700;}
+.home-menu-links{display:grid;gap:9px;margin-top:4px;}
+.home-menu-link{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px;padding:10px 12px;border-radius:16px;text-decoration:none!important;color:#302821!important;background:#fff;border:1px solid rgba(222,202,174,.68);box-shadow:0 7px 18px rgba(77,51,25,.045);}
+.home-menu-link span{display:flex;align-items:center;gap:9px;font-size:13px;font-weight:900;}
+.home-menu-link svg{width:22px;height:22px;stroke:#b9843e;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;}
+.home-menu-link i{font-style:normal;color:#b09471;font-size:20px;}
+.home-menu-call{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:15px;background:linear-gradient(180deg,#d7a95f 0%,#b87b31 100%);color:#fff!important;text-decoration:none!important;font-size:13.5px;font-weight:950;box-shadow:0 10px 24px rgba(155,96,33,.18);}
+.home-menu-call svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;}
+</style>
+
+<style id="sadaf-fav-heart-fill-fix">
+/* علاقه‌مندی فعال: خود قلب روشن می‌شود؛ نقطه/نشان کناری حذف است */
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites::after,
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites:after{
+  content:none!important;
+  display:none!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites{
+  color:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites .icon{
+  color:#c89342!important;
+  stroke:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites .icon path{
+  fill:#c89342!important;
+  stroke:#c89342!important;
+}
+.bottom-nav .nav-item[href*="favorites.html"].has-favorites small{
+  color:#c89342!important;
+  font-weight:950!important;
+}
+</style>
+<script src="private-guard.js?v=privacy-separate-20260611"></script>
+</head>
+<body><div class="app-shell"><header class="topbar topbar-lux">
+  <div class="brand-wrap lux-brand">
+<img alt="لوگو" class="brand-logo" src="logo.png"/>
+<div class="brand-copy">
+<div class="brand-text">املاک صدف پردیس</div>
+<small>مقایسه هوشمند فایل‌ها</small>
+</div>
+</div>
+  <button aria-controls="homeMenuDrawer" aria-expanded="false" aria-label="منو" class="menu-btn lux-menu-btn" type="button"><span></span><span></span><span></span></button>
+
+
+
+</header>
+<div class="home-menu-backdrop" data-home-menu-close=""></div>
+<aside aria-hidden="true" aria-label="منوی خانه" class="home-menu-drawer" id="homeMenuDrawer">
+<div class="home-menu-head">
+<div class="home-menu-brand">
+<img alt="لوگو" src="logo.png"/>
+<div><strong>املاک صدف پردیس</strong><small>دسترسی سریع</small></div>
+</div>
+<button aria-label="بستن منو" class="home-menu-close" data-home-menu-close="" type="button">×</button>
+</div>
+<div class="home-menu-user">
+<b>سلام، به صدف خوش آمدید</b>
+<span>برای ثبت ملک، مشاهده آگهی‌ها یا پیگیری درخواست‌ها از گزینه‌های زیر استفاده کنید.</span>
+</div>
+<nav class="home-menu-links">
+<a class="home-menu-link" href="submit-property.html"><span><svg viewbox="0 0 24 24"><path d="M12 5v14"></path><path d="M5 12h14"></path><path d="M4 20h16"></path></svg>ثبت ملک من</span><i>‹</i></a>
+<a class="home-menu-link" href="phase-guide.html"><span><svg viewbox="0 0 24 24"><path d="M5 20V7l7-4 7 4v13"></path><path d="M8 20v-4h3v4M13 20v-4h3v4"></path><path d="M8.2 9.5h2M13.8 9.5h2M8.2 12.5h2M13.8 12.5h2"></path></svg>معرفی فازهای پردیس</span><i>‹</i></a>
+<a class="home-menu-link" href="consultants.html"><span><svg viewbox="0 0 24 24"><circle cx="9" cy="8" r="3.2"></circle><path d="M3.8 20c.9-3.6 3.2-5.4 5.2-5.4s4.3 1.8 5.2 5.4"></path><circle cx="17" cy="9" r="2.5"></circle><path d="M14.8 15.5c2.3.3 4.1 1.8 4.9 4.5"></path></svg>معرفی مشاورین صدف</span><i>‹</i></a>
+<a class="home-menu-link" href="magazine.html"><span><svg viewbox="0 0 24 24"><path d="M5 5.5h10.5A3.5 3.5 0 0 1 19 9v9.5H7A2 2 0 0 1 5 16.5v-11z"></path><path d="M8 9h7M8 12h7M8 15h4"></path></svg>مجله</span><i>‹</i></a>
+<a class="home-menu-link" href="about.html"><span><svg viewbox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 10.5v5.2M12 7.4h.01"></path></svg>درباره ما</span><i>‹</i></a>
+<a class="home-menu-link" href="advisor-login.html"><span><svg viewbox="0 0 24 24"><path d="M10 17l5-5-5-5"></path><path d="M15 12H4"></path><path d="M14 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4"></path></svg>ورود مشاوران صدف</span><i>‹</i></a>
+</nav>
+<a class="home-menu-call" href="tel:+982176240118"><svg viewbox="0 0 24 24"><path d="M6.6 4.8 9 4.2l2 4.5-1.5 1.1c1 2 2.6 3.6 4.7 4.7l1.1-1.5 4.5 2-.6 2.4c-.2.8-.9 1.3-1.7 1.2C10.9 18 6 13.1 5.4 6.5c-.1-.8.4-1.5 1.2-1.7z"></path></svg>تماس با املاک صدف</a>
+</aside><main><section class="compare-head"><span class="compare-kicker">راهنمای تصمیم‌گیری مشتریان صدف</span><h1>مقایسه هوشمند فایل‌ها</h1><p>۲ تا ۳ فایل را انتخاب کنید؛ صدف ساده و سریع نشان می‌دهد کدام گزینه برای شما مناسب‌تر است.</p></section><section class="priority-card" id="priorityCard"><strong>اولویت شما در این مقایسه چیست؟</strong><span class="hint">هدف اصلی‌تان را انتخاب کنید تا پیشنهاد صدف دقیق‌تر شود.</span><div class="priority-grid" id="priorityGrid"><button class="active" data-priority="economic">قیمت مناسب‌تر</button><button data-priority="residence">مناسب سکونت</button><button data-priority="investment">سرمایه‌گذاری</button><button data-priority="features">امکانات کامل‌تر</button><button data-priority="area">متراژ بیشتر</button><button data-priority="phase">فاز بهتر</button></div></section><section id="compareContent"></section></main><nav class="bottom-nav"><a class="nav-item active" href="profile.html"><svg class="icon" viewbox="0 0 24 24"><circle cx="12" cy="8" r="3.8"></circle><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"></path></svg><small>پروفایل</small></a><a class="nav-item" href="favorites.html"><svg class="icon" viewbox="0 0 24 24"><path d="M12 20.8s-7.8-4.7-7.8-10.7A4.9 4.9 0 0 1 12 6a4.9 4.9 0 0 1 7.8 4.1c0 6-7.8 10.7-7.8 10.7z"></path></svg><small>علاقه‌مندی‌ها</small></a><a class="nav-item" href="ads.html"><svg class="icon" viewbox="0 0 24 24"><rect height="12" rx="1.2" width="14" x="5" y="8"></rect><path d="M8 8V5.2h8V8"></path><path d="M9.2 14h5.6"></path></svg><small>آگهی‌ها</small></a><a class="nav-item" href="search.html"><svg class="icon" viewbox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg><small>جستجو</small></a><a class="nav-item" href="index.html"><svg class="icon" viewbox="0 0 24 24"><path d="M3.5 11.5 12 4.5l8.5 7v8.2a.8.8 0 0 1-.8.8h-5.1v-6H9.4v6H4.3a.8.8 0 0 1-.8-.8z"></path><path d="M9.4 20.5v-6h5.2v6"></path></svg><small>خانه</small></a></nav></div>
+<script>
+
+(function(){
+ var KEY='sadafCompareListings', FAV='sadafFavoriteListings', VIEWED='sadafViewedProperties', REQUESTS='sadafPrivateRequests', priority='economic';
+ function canUseCompare(){return localStorage.getItem('sadafCustomerLoggedIn')==='1';}
+ var seed=[];
+ var phaseData={1:{avg:56000000,speed:58,liquidity:61,growth:56},2:{avg:69000000,speed:72,liquidity:78,growth:70},3:{avg:61000000,speed:68,liquidity:72,growth:66},4:{avg:54000000,speed:55,liquidity:58,growth:55},5:{avg:59000000,speed:63,liquidity:66,growth:62},6:{avg:50000000,speed:48,liquidity:52,growth:50},7:{avg:52000000,speed:50,liquidity:54,growth:51},8:{avg:57000000,speed:70,liquidity:74,growth:68},9:{avg:53000000,speed:57,liquidity:60,growth:58},10:{avg:49000000,speed:46,liquidity:50,growth:52},11:{avg:48000000,speed:44,liquidity:49,growth:53}};
+ function fa(n){return String(n==null?'':n).replace(/\d/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'[Number(d)];});}
+ function esc(v){return String(v==null?'':v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+ function read(k){try{var d=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(d)?d:[];}catch(e){return []}}
+ function write(items){try{localStorage.setItem(KEY,JSON.stringify(items.slice(0,3)));}catch(e){}}
+ function normDigits(v){return String(v||'').replace(/[۰-۹]/g,function(d){return '۰۱۲۳۴۵۶۷۸۹'.indexOf(d);}).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d);});}
+ function num(v){if(typeof v==='number')return v;return Number(normDigits(v).replace(/[^0-9]/g,''))||0;}
+ function clamp(v,min,max){return Math.max(min,Math.min(max,v));}
+ function items(){var a=read(KEY).filter(Boolean);return a.slice(0,3);}
+ function metaText(it){return ((Array.isArray(it.meta)?it.meta.join(' '):'')+' '+(it.location||'')+' '+(it.title||'')+' '+(it.parking||'')+' '+(it.description||'')).trim();}
+ function has(it,word){return metaText(it).indexOf(word)>-1;}
+ function phaseNumber(it){var m=normDigits(metaText(it)).match(/فاز\s*([0-9]+)/);return m?Number(m[1]):0;}
+ function priceOf(it){return num(it.priceNum)||num(it.price)||num(it.totalPrice);}
+ function areaOf(it){var m=normDigits(metaText(it)).match(/([0-9]+)\s*متر/);return num(it.area)||num(m?m[1]:'');}
+ function ppmOf(it){var p=priceOf(it),a=areaOf(it);return p&&a?p/a:0;}
+ function titleShort(it){return (it&&it.title)||'فایل صدف';}
+ function metrics(all){var prices=all.map(priceOf).filter(Boolean),areas=all.map(areaOf).filter(Boolean),ppms=all.map(ppmOf).filter(Boolean);return {minPrice:prices.length?Math.min.apply(null,prices):0,maxPrice:prices.length?Math.max.apply(null,prices):0,maxArea:areas.length?Math.max.apply(null,areas):0,minArea:areas.length?Math.min.apply(null,areas):0,minPPM:ppms.length?Math.min.apply(null,ppms):0,maxPPM:ppms.length?Math.max.apply(null,ppms):0};}
+ function featureCount(it){return (has(it,'پارکینگ')?1:0)+(has(it,'آسانسور')?1:0)+(has(it,'انباری')?1:0)+(has(it,'نوساز')?1:0)+(has(it,'نور')||has(it,'خوش')?1:0);}
+ function lowerScore(v,min,max){if(!v||!min||!max||max===min)return 70;return clamp(Math.round(100-(v-min)/(max-min)*35),45,100);}
+ function higherScore(v,min,max){if(!v||!min||!max||max===min)return 70;return clamp(Math.round(65+(v-min)/(max-min)*35),45,100);}
+ function marketScore(ppm,avg){if(!ppm||!avg)return 60;return clamp(Math.round(70+((avg-ppm)/avg)*85),35,100);}
+ function preferredPhases(){var counts={};function add(ph){ph=Number(ph)||0;if(ph)counts[ph]=(counts[ph]||0)+1;}read(REQUESTS).forEach(function(r){String((r&&r.phase)||'').replace(/[۰-۹0-9]+/g,function(x){add(normDigits(x));});});read(FAV).forEach(function(it){add(phaseNumber(it));});read(VIEWED).forEach(function(it){add(phaseNumber(it));});return counts;}
+ function behaviorScore(it){var ph=phaseNumber(it),counts=preferredPhases(),score=55;if(ph&&counts[ph])score+=Math.min(24,counts[ph]*8);read(FAV).forEach(function(f){if(String(f&&f.id)===String(it&&it.id))score+=12;});read(VIEWED).forEach(function(v){if(String(v&&v.id)===String(it&&it.id)||String(v&&v.propertyId)===String(it&&it.id))score+=10;});return clamp(score,45,100);}
+ function analyze(it,all){
+  var m=metrics(all),p=priceOf(it),a=areaOf(it),ppm=ppmOf(it),fc=featureCount(it),ph=phaseNumber(it),pd=phaseData[ph]||{avg:0,speed:55,liquidity:55,growth:55};
+  var points={budget:lowerScore(p,m.minPrice,m.maxPrice),value:lowerScore(ppm,m.minPPM,m.maxPPM),area:higherScore(a,m.minArea,m.maxArea),features:clamp(50+fc*10,45,100),market:marketScore(ppm,pd.avg),speed:pd.speed,liquidity:pd.liquidity,growth:pd.growth,behavior:behaviorScore(it),phase:ph?clamp((pd.liquidity+pd.growth)/2,45,100):55};
+  points.residence=clamp(45+(a>=100?14:6)+(has(it,'پارکینگ')?12:0)+(has(it,'آسانسور')?11:0)+(has(it,'محیط آرام')||has(it,'خوش')?9:0)+(fc*3),45,100);
+  points.investment=clamp((points.market*0.35)+(points.liquidity*0.25)+(points.growth*0.25)+(points.speed*0.15),45,100);
+  var maps={economic:{budget:26,value:19,market:18,liquidity:12,speed:10,behavior:8,features:7},residence:{residence:28,features:20,area:16,behavior:12,liquidity:10,budget:8,market:6},investment:{market:24,growth:22,liquidity:20,speed:15,value:9,behavior:6,budget:4},features:{features:35,residence:18,area:12,liquidity:10,behavior:10,budget:8,market:7},area:{area:35,residence:18,value:14,budget:12,features:10,behavior:6,market:5},phase:{liquidity:24,growth:20,speed:18,market:16,behavior:12,value:6,budget:4}};
+  var weights=maps[priority]||maps.economic,score=0,total=0;Object.keys(weights).forEach(function(k){score+=(points[k]||55)*weights[k];total+=weights[k];});score=Math.round(score/Math.max(1,total));
+  var reasonSets={
+   economic:[points.budget>=78?'از نظر بودجه و فشار مالی مناسب‌تر است':'',points.value>=72?'قیمت هر متر مناسب‌تری دارد':'',points.market>=72?'نسبت به شاخص قیمت همان فاز ارزش خرید بهتری دارد':'',points.liquidity>=70?'در کنار قیمت مناسب، نقدشوندگی قابل قبولی دارد':''],
+   residence:[points.residence>=72?'برای سکونت انتخاب کامل‌تری است':'',points.features>=70?'امکانات اصلی مثل پارکینگ، آسانسور یا انباری را بهتر پوشش می‌دهد':'',points.area>=72?'متراژ و فضای کاربردی‌تری برای زندگی دارد':'',points.behavior>=70?'به سلیقه و فایل‌هایی که قبلاً دیده‌اید نزدیک‌تر است':''],
+   investment:[points.growth>=66?'شاخص رشد قیمتی فاز قوی‌تر است':'',points.liquidity>=68?'نقدشوندگی بهتری دارد':'',points.speed>=68?'فایل‌های مشابه در این محدوده سریع‌تر معامله می‌شوند':'',points.market>=70?'نسبت به قیمت همان فاز ارزش بررسی بیشتری دارد':''],
+   features:[points.features>=70?'امکانات کامل‌تری دارد':'',points.residence>=70?'برای استفاده روزمره و سکونت راحت‌تر است':'',has(it,'پارکینگ')?'پارکینگ دارد':'',has(it,'آسانسور')?'آسانسور دارد':'',has(it,'انباری')?'انباری دارد':''],
+   area:[points.area>=72?'متراژ بیشتری نسبت به گزینه‌های دیگر دارد':'',points.residence>=70?'از نظر فضای سکونت انتخاب راحت‌تری است':'',points.value>=68?'با توجه به متراژ، ارزش خرید قابل قبولی دارد':''],
+   phase:[points.liquidity>=68?'فاز آن نقدشوندگی بهتری دارد':'',points.growth>=66?'رشد قیمتی فاز مناسب‌تر است':'',points.speed>=68?'سرعت فروش فایل‌های مشابه در این فاز بهتر است':'',points.market>=70?'نسبت به شاخص قیمت همان فاز وضعیت قابل قبولی دارد':'']
+  };
+  var strengths=(reasonSets[priority]||reasonSets.economic).filter(Boolean);
+  if(points.behavior>=76 && strengths.indexOf('به سلیقه و فایل‌هایی که قبلاً دیده‌اید نزدیک‌تر است')<0)strengths.push('به سلیقه و فایل‌هایی که قبلاً دیده‌اید نزدیک‌تر است');
+  if(!strengths.length)strengths.push('با اولویت انتخابی شما هماهنگ‌تر است');
+  return {score:clamp(score,45,100),points:points,strengths:strengths.slice(0,3),price:p,area:a,ppm:ppm,features:fc,phase:ph};
+ }
+ function bestBy(scored,key){return scored.slice().sort(function(a,b){return ((b.a.points&&b.a.points[key])||0)-((a.a.points&&a.a.points[key])||0);})[0]||scored[0];}
+ function mainBenefit(it,a){
+  var pts=a.points||{}, label='هماهنگ‌تر با انتخاب شما', detail='امتیاز این فایل با اولویت انتخابی شما بهتر است.';
+  if(priority==='economic'){
+   if(pts.budget>=pts.value && pts.budget>=pts.market){label='بودجه مناسب‌تر';detail='فشار مالی کمتری نسبت به گزینه‌های دیگر دارد.';}
+   else if(pts.market>=pts.value){label='ارزش خرید بهتر';detail='قیمت آن نسبت به شاخص همان فاز منطقی‌تر است.';}
+   else{label='قیمت هر متر بهتر';detail='از نظر قیمت هر متر به‌صرفه‌تر دیده می‌شود.';}
+  }else if(priority==='residence'){
+   if(pts.features>=pts.area){label='سکونت راحت‌تر';detail='امکانات و شرایط استفاده روزمره کامل‌تر است.';}
+   else{label='فضای زندگی بهتر';detail='متراژ و فضای کاربردی‌تری برای سکونت دارد.';}
+  }else if(priority==='investment'){
+   if(pts.growth>=pts.liquidity && pts.growth>=pts.speed){label='رشد قیمتی بهتر';detail='شاخص رشد این فاز برای سرمایه‌گذاری قوی‌تر است.';}
+   else if(pts.liquidity>=pts.speed){label='نقدشوندگی بهتر';detail='فروش دوباره آن می‌تواند راحت‌تر باشد.';}
+   else{label='سرعت فروش بهتر';detail='فایل‌های مشابه در این محدوده سریع‌تر معامله می‌شوند.';}
+  }else if(priority==='features'){
+   if(has(it,'پارکینگ')){label='پارکینگ دارد';detail='یکی از امکانات اصلی مورد نیاز مشتری را پوشش می‌دهد.';}
+   else if(has(it,'آسانسور')){label='آسانسور دارد';detail='برای استفاده روزمره راحت‌تر است.';}
+   else if(has(it,'انباری')){label='انباری دارد';detail='امکانات جانبی کامل‌تری نسبت به برخی گزینه‌ها دارد.';}
+   else{label='امکانات کامل‌تر';detail='از نظر امکانات کلی امتیاز بهتری گرفته است.';}
+  }else if(priority==='area'){
+   label='متراژ بهتر';detail='فضای بیشتری نسبت به گزینه‌های دیگر ارائه می‌دهد.';
+  }else if(priority==='phase'){
+   if(pts.liquidity>=pts.growth && pts.liquidity>=pts.speed){label='فاز نقدشونده‌تر';detail='فاز این فایل از نظر نقدشوندگی امتیاز بهتری دارد.';}
+   else if(pts.growth>=pts.speed){label='فاز رو‌به‌رشدتر';detail='شاخص رشد قیمتی این فاز بهتر است.';}
+   else{label='فاز پرتقاضاتر';detail='سرعت فروش فایل‌های مشابه در این فاز بهتر است.';}
+  }
+  if(pts.behavior>=76 && priority!=='features'){detail+=' با سلیقه قبلی شما هم نزدیک است.';}
+  return {label:label,detail:detail};
+ }
+ function render(){var raw=items(),box=document.getElementById('compareContent');if(!box)return;var priorityCard=document.getElementById('priorityCard');if(!canUseCompare()){if(priorityCard)priorityCard.style.display='none';box.innerHTML='<section class="empty-compare"><strong>مقایسه فایل‌ها مخصوص پروفایل مشتری است</strong><p>برای استفاده از مقایسه هوشمند، ابتدا وارد پروفایل خود شوید تا انتخاب‌ها و تحلیل صدف برای حساب شما ذخیره شود.</p><div class="empty-actions"><a class="primary" href="profile-login.html?next=compare.html">ورود به پروفایل</a><a class="secondary" href="ads.html">مشاهده آگهی‌ها</a></div></section>';return;}if(priorityCard)priorityCard.style.display='block';if(!raw.length){box.innerHTML='<section class="empty-compare"><strong>هنوز فایلی برای مقایسه انتخاب نشده</strong><p>از علاقه‌مندی‌ها یا صفحه جزئیات ملک، ۲ تا ۳ فایل را به مقایسه اضافه کنید.</p><div class="empty-actions"><a class="primary" href="ads.html">رفتن به آگهی‌ها</a><a class="secondary" href="favorites.html">علاقه‌مندی‌ها</a></div></section>';return;}
+  var scored=raw.map(function(it){return {it:it,a:analyze(it,raw)};}).sort(function(x,y){return y.a.score-x.a.score;});var best=scored[0],market=bestBy(scored,'market'),liquid=bestBy(scored,'liquidity'),growth=bestBy(scored,'growth');var purpose={economic:'قیمت مناسب‌تر',residence:'سکونت',investment:'سرمایه‌گذاری',features:'امکانات کامل‌تر',area:'متراژ بیشتر',phase:'فاز بهتر'}[priority]||'قیمت مناسب‌تر';
+  var topReason=best.a.strengths&&best.a.strengths.length?best.a.strengths[0]:'با اولویت شما هماهنگ‌تر است';
+  var summary=titleShort(best.it)+' در این مقایسه انتخاب مناسب‌تری است، چون '+topReason+' و نسبت به فایل‌های دیگر امتیاز بالاتری گرفته است.';
+  var html='<section class="summary-card"><h2>جمع‌بندی صدف</h2><div class="summary-hero"><small>پیشنهاد ساده و سریع برای تصمیم‌گیری</small><strong>'+esc(titleShort(best.it))+'</strong><span class="score-pill">امتیاز صدف '+fa(best.a.score)+' از ۱۰۰</span></div><p class="summary-text">'+esc(summary)+'</p><ul class="reason-list"><li><strong>بهترین انتخاب این مقایسه:</strong> '+esc(titleShort(best.it))+'</li><li><strong>دلیل اصلی:</strong> '+esc(topReason)+'</li><li><strong>نکته:</strong> امتیاز صدف برای کمک به انتخاب است؛ قبل از تصمیم نهایی، جزئیات ملک را هم بررسی کنید.</li></ul></section>';
+  html+='<section class="compare-card"><h2>فایل‌های انتخاب‌شده</h2><span class="hint">برای مشاهده جزئیات، روی خود کارت فایل بزنید. گزینه ضعیف‌تر را هم می‌توانید از مقایسه حذف کنید.</span><div class="property-strip">'+scored.map(function(o){var it=o.it,a=o.a,b=mainBenefit(it,a);var href=it.href||('property-detail.html?id='+encodeURIComponent(it.id||''));return '<article class="compare-property" role="link" tabindex="0" data-href="'+esc(href)+'"><button class="compare-remove" data-id="'+esc(it.id)+'" type="button" aria-label="حذف از مقایسه">×</button><img src="'+esc(it.img||'featured1.jpg')+'" alt="'+esc(it.title)+'"><div class="compare-property-body"><h3>'+esc(it.title)+'</h3><small>'+esc(it.location||'پردیس')+'</small><div class="compare-actions"><span class="compare-score">'+fa(a.score)+' از ۱۰۰</span></div><div class="benefit-line"><span class="benefit-tag">مزیت اصلی: '+esc(b.label)+'</span><span class="benefit-detail">'+esc(b.detail)+'</span></div></div></article>';}).join('')+'</div></section>';
+  if(raw.length<2){html+='<section class="empty-compare"><strong>برای مقایسه واقعی حداقل دو فایل لازم است</strong><p>الان فقط یک فایل انتخاب شده. یک فایل دیگر اضافه کنید تا جمع‌بندی دقیق‌تر شود.</p><div class="empty-actions"><a class="primary" href="ads.html">افزودن فایل</a><a class="secondary" href="favorites.html">از علاقه‌مندی‌ها</a></div></section>';}box.innerHTML=html;
+ }
+ var grid=document.getElementById('priorityGrid');if(grid){grid.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;priority=b.dataset.priority||'economic';document.querySelectorAll('#priorityGrid button').forEach(function(x){x.classList.remove('active');});b.classList.add('active');render();});}
+ document.addEventListener('click',function(e){var b=e.target.closest('.compare-remove');if(!b)return;e.preventDefault();e.stopPropagation();if(!canUseCompare())return;var id=b.dataset.id;write(read(KEY).filter(function(x){return String(x&&x.id)!==String(id);}));render();});
+ document.addEventListener('click',function(e){var card=e.target.closest('.compare-property');if(!card||e.target.closest('.compare-remove'))return;var href=card.dataset.href;if(href)window.location.href=href;});
+ document.addEventListener('keydown',function(e){if(e.key!=='Enter'&&e.key!==' ')return;var card=e.target.closest('.compare-property');if(!card||e.target.closest('.compare-remove'))return;e.preventDefault();var href=card.dataset.href;if(href)window.location.href=href;});
+ render();
+})();
+
+</script>
+<script id="home-hamburger-drawer-js">
+(function(){
+  var btn=document.querySelector('.topbar .lux-menu-btn');
+  var drawer=document.getElementById('homeMenuDrawer');
+  if(!btn || !drawer) return;
+  var closers=document.querySelectorAll('[data-home-menu-close]');
+  function openMenu(){
+    document.body.classList.add('home-menu-open');
+    btn.setAttribute('aria-expanded','true');
+    drawer.setAttribute('aria-hidden','false');
+  }
+  function closeMenu(){
+    document.body.classList.remove('home-menu-open');
+    btn.setAttribute('aria-expanded','false');
+    drawer.setAttribute('aria-hidden','true');
+  }
+  btn.addEventListener('click',function(e){e.preventDefault();document.body.classList.contains('home-menu-open')?closeMenu():openMenu();});
+  closers.forEach(function(el){el.addEventListener('click',closeMenu);});
+  drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeMenu);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape') closeMenu();});
+})();
+</script>
+
+<script id="sadaf-bottom-favorites-state-js">
+(function(){
+  var KEY='sadafFavoriteListings';
+  function readFavs(){
+    try{var d=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(d)?d:[];}catch(e){return [];}
+  }
+  function updateFavNav(){
+    var has=readFavs().length>0;
+    document.querySelectorAll('.bottom-nav .nav-item[href*="favorites.html"]').forEach(function(item){
+      item.classList.toggle('has-favorites',has);
+      if(has){item.setAttribute('aria-label','علاقه‌مندی‌ها؛ فایل ذخیره‌شده دارید');}
+      else{item.removeAttribute('aria-label');}
+    });
+  }
+  function delayed(){setTimeout(updateFavNav,80);setTimeout(updateFavNav,260);}
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',updateFavNav); else updateFavNav();
+  window.addEventListener('storage',function(e){if(e.key===KEY) updateFavNav();});
+  document.addEventListener('click',function(e){
+    if(e.target.closest('.featured-fav-btn,.detail-fav-btn,.fav-remove,#clearFavs')) delayed();
+  },true);
+})();
+</script>
+
+</body>
+</html>
